@@ -1,0 +1,30 @@
+import type { MagicBentoItem } from '@/components/magic-bento/magic-bento'
+import { BentoGrid } from '@/components/portfolio/bento-grid'
+import { AboutCard } from '@/components/portfolio/cards/about-card'
+import { ContactCard } from '@/components/portfolio/cards/contact-card'
+import { InterestsCard } from '@/components/portfolio/cards/interests-card'
+import { LocationCard } from '@/components/portfolio/cards/location-card'
+import { ProjectsCard } from '@/components/portfolio/cards/projects-card'
+import { ResumeCard } from '@/components/portfolio/cards/resume-card'
+import { SkillsCard } from '@/components/portfolio/cards/skills-card'
+import { StatsCard } from '@/components/portfolio/cards/stats-card'
+import { profile } from '@/lib/portfolio-data'
+
+export function HomeBento() {
+  const items: MagicBentoItem[] = [
+    { id: 'about', colSpan: 2, rowSpan: 2, image: profile.photoUrl, content: <AboutCard /> },
+    { id: 'projects', colSpan: 2, content: <ProjectsCard /> },
+    { id: 'stats', content: <StatsCard /> },
+    { id: 'skills', rowSpan: 2, content: <SkillsCard /> },
+    { id: 'interests', colSpan: 2, content: <InterestsCard /> },
+    { id: 'location', content: <LocationCard /> },
+    { id: 'contact', colSpan: 2, content: <ContactCard /> },
+    { id: 'resume', colSpan: 2, content: <ResumeCard /> },
+  ]
+
+  return (
+    <section aria-label="Portfolio overview">
+      <BentoGrid items={items} />
+    </section>
+  )
+}
