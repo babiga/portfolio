@@ -10,8 +10,8 @@ export function BentoGrid({ items }: { items: MagicBentoItem[] }) {
       rowHeight={212}
       gap={14}
       radius={24}
-      theme="dark"
-      glowColor="94, 207, 232"
+      theme="light"
+      glowColor="24, 24, 27"
       enableStars
       particleCount={18}
       enableTilt
