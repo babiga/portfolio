@@ -17,7 +17,7 @@ export function ResumeCard() {
           className="inline-flex w-fit items-center gap-2 rounded-full bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-transform hover:scale-[1.03] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
         >
           <FileText aria-hidden="true" className="size-4" />
-          babiga_cv_2026.pdf
+          Open PDF
           <ArrowUpRight aria-hidden="true" className="size-4" />
         </a>
       </div>

@@ -1,8 +1,16 @@
 import {
+  Award,
+  Briefcase,
+  Code2,
+  FolderKanban,
   GitPullRequest,
   Layers,
+  Palette,
   PenTool,
+  Server,
   ShoppingBag,
+  Smartphone,
+  Timer,
   type LucideIcon,
 } from 'lucide-react'
 
@@ -25,18 +33,18 @@ export const profile = {
   ],
 }
 
-export const stats: { value: string; label: string }[] = [
-  { value: '5', label: 'Years employed' },
-  { value: '22', label: 'Projects' },
-  { value: '8+', label: 'Years experience' },
-  { value: '11,000', label: 'Hours worked' },
+export const stats: { value: string; label: string; icon: LucideIcon }[] = [
+  { value: '5', label: 'Years employed', icon: Briefcase },
+  { value: '22', label: 'Projects', icon: FolderKanban },
+  { value: '8+', label: 'Years experience', icon: Award },
+  { value: '11,000', label: 'Hours worked', icon: Timer },
 ]
 
-export const skills: { name: string; level: number }[] = [
-  { name: 'React, Next.js and frontend', level: 100 },
-  { name: 'Express, TypeScript and backend', level: 100 },
-  { name: 'Flutter and mobile apps', level: 95 },
-  { name: 'UI/UX and graphic design', level: 80 },
+export const skills: { name: string; level: number; icon: LucideIcon }[] = [
+  { name: 'React, Next.js and frontend', level: 100, icon: Code2 },
+  { name: 'Express, TypeScript and backend', level: 100, icon: Server },
+  { name: 'Flutter and mobile apps', level: 95, icon: Smartphone },
+  { name: 'UI/UX and graphic design', level: 80, icon: Palette },
 ]
 
 export const interests: { label: string; icon: LucideIcon }[] = [
