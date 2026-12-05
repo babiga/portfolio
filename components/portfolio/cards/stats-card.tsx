@@ -7,7 +7,7 @@ export function StatsCard() {
   return (
     <div className="flex flex-1 flex-col justify-between gap-4">
       <CardLabel>Track record</CardLabel>
-      <dl className="grid grid-cols-2 gap-x-6 gap-y-3">
+      <dl className="grid grid-cols-1 gap-y-4 min-[360px]:grid-cols-2 min-[360px]:gap-x-6 min-[360px]:gap-y-3">
         {stats.map(({ label, value, icon: Icon }, index) => (
           <div
             key={label}
