@@ -7,13 +7,13 @@ export function BentoGrid({ items }: { items: MagicBentoItem[] }) {
     <MagicBento
       items={items}
       columns={4}
-      rowHeight={212}
-      gap={14}
-      radius={24}
+      rowHeight={240}
+      gap={15}
+      radius={28}
       theme="light"
       glowColor="24, 24, 27"
       enableStars
-      particleCount={18}
+      particleCount={28}
       enableTilt
     />
   )
