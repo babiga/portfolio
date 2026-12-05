@@ -2,6 +2,7 @@ import {
   Award,
   Briefcase,
   Code2,
+  FileText,
   FolderKanban,
   GitPullRequest,
   Layers,
@@ -26,12 +27,21 @@ export const profile = {
   cvUrl: 'https://babiga.github.io/babiga_cv_2026.pdf',
   photoUrl:
     'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/babiga-lnKVA1g3c2iyznom4dARgFtYwSxfyk.jpg',
-  socials: [
-    { label: 'Facebook', href: 'https://www.facebook.com/babigaa' },
-    { label: 'Tumblr', href: 'https://babiga.tumblr.com' },
-    { label: 'SoundCloud', href: 'https://soundcloud.com/babiga' },
-  ],
 }
+
+export type PortfolioLink = {
+  label: string
+  href: string
+  logo?: string
+  icon?: LucideIcon
+}
+
+export const links: PortfolioLink[] = [
+  { label: 'Facebook', href: 'https://www.facebook.com/babigaa', logo: '/logos/facebook.svg' },
+  { label: 'Tumblr', href: 'https://babiga.tumblr.com', logo: '/logos/tumblr.svg' },
+  { label: 'SoundCloud', href: 'https://soundcloud.com/babiga', logo: '/logos/soundcloud.svg' },
+  { label: 'CV', href: profile.cvUrl, icon: FileText },
+]
 
 export const stats: { value: string; label: string; icon: LucideIcon }[] = [
   { value: '5', label: 'Years employed', icon: Briefcase },
