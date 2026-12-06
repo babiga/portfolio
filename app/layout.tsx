@@ -14,36 +14,20 @@ const geist = Geist({
 })
 
 export const metadata: Metadata = {
-  title: 'Baterdene Ochirbal (babiga) | Full-stack product engineer',
+  title: 'Baterdene Ochirbal (babiga)',
   description:
-    'Portfolio of Baterdene Ochirbal (babiga), a full-stack developer in Ulaanbaatar, Mongolia, building web and mobile products with React, Next.js, Express, and Flutter.',
+    'Portfolio of Baterdene Ochirbal (babiga), a full-stack product engineer from Ulaanbaatar, Mongolia, building web and mobile products using modern technologies.',
   keywords: [
     'babiga',
     'Baterdene Ochirbal',
     'full-stack developer',
+    'product engineer',
     'Ulaanbaatar',
     'Next.js',
     'React',
     'Flutter',
   ],
-  generator: 'v0.app',
-  icons: {
-    icon: [
-      {
-        url: '/icon-light-32x32.png',
-        media: '(prefers-color-scheme: light)',
-      },
-      {
-        url: '/icon-dark-32x32.png',
-        media: '(prefers-color-scheme: dark)',
-      },
-      {
-        url: '/icon.svg',
-        type: 'image/svg+xml',
-      },
-    ],
-    apple: '/apple-icon.png',
-  },
+  manifest:"/site.webmanifest"
 }
 
 export const viewport: Viewport = {
