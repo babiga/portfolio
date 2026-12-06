@@ -18,8 +18,9 @@ export function HomeBento() {
     { id: 'skills', colSpan: 2, rowSpan: 3, content: <SkillsCard /> },
     { id: 'interests', colSpan: 2, content: <InterestsCard /> },
     { id: 'contact', colSpan: 2, content: <ContactCard /> },
-    { id: 'location', colSpan: 2, rowSpan: 2, content: <LocationCard /> },
-    { id: 'links', colSpan: 2, rowSpan: 1, content: <LinksCard /> },
+    { id: 'location', colSpan: 2, content: <LocationCard /> },
+    { id: 'artist', colSpan: 2, content: <LocationCard /> },
+    { id: 'links', colSpan: 2, content: <LinksCard /> },
   ]
 
   return (

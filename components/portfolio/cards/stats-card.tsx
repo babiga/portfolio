@@ -14,7 +14,7 @@ export function StatsCard() {
             className="flex flex-col gap-2 px-3 py-3 odd:pl-0 even:pl-5 motion-safe:animate-fade-up"
             style={{ animationDelay: `${index * STAT_STAGGER_MS}ms` }}
           >
-            <dd className="font-display text-3xl font-semibold leading-none tracking-tight text-primary tabular-nums">
+            <dd className="font-display text-xl font-semibold leading-none tracking-tight text-primary tabular-nums">
               {value}
             </dd>
             <dt className="flex items-center gap-1.5 text-sm leading-snug text-muted-foreground">
