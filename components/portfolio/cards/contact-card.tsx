@@ -7,7 +7,7 @@ const linkClass =
 
 export function ContactCard() {
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-1 flex-col justify-between gap-4">
       <CardLabel>Contact</CardLabel>
       <ul className="flex flex-col gap-2.5">
         <li>

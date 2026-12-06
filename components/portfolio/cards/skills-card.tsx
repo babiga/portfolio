@@ -7,7 +7,7 @@ export function SkillsCard() {
   return (
     <div className="flex flex-1 flex-col gap-4">
       <CardLabel>Skills</CardLabel>
-      <div className="flex flex-col gap-5">
+      <div className="flex flex-1 flex-col justify-center gap-5">
         {skillGroups.map((group, groupIndex) => {
           const Icon = group.icon
 
