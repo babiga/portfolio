@@ -8,7 +8,7 @@ export function AboutCard() {
         {profile.name}
       </h1>
       <p className="text-base text-background/85">
-        {profile.role} · {profile.location}
+        {profile.role}
       </p>
     </div>
   )
