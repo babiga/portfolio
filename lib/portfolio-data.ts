@@ -37,6 +37,7 @@ export type PortfolioLink = {
 }
 
 export const links: PortfolioLink[] = [
+  { label: 'Artist profile', href: 'https://www.khangalhugo.art', logo: '/logos/khangalhugo.png' },
   { label: 'Facebook', href: 'https://www.facebook.com/babigaa', logo: '/logos/facebook.svg' },
   { label: 'Tumblr', href: 'https://babiga.tumblr.com', logo: '/logos/tumblr.svg' },
   { label: 'SoundCloud', href: 'https://soundcloud.com/babiga', logo: '/logos/soundcloud.svg' },
