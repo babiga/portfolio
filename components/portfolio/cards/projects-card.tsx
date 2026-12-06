@@ -25,17 +25,23 @@ function ProjectList({ items, duplicate = false }: { items: Project[]; duplicate
       className="flex shrink-0 gap-6 pr-6"
     >
       {items.map((project, index) => (
-        <li key={`${project.name}-${index}`} className="flex shrink-0 flex-col items-center gap-2">
-          <div className="grid overflow-hidden size-16 place-items-center rounded-2xl border border-border bg-card transition-[border-color] duration-300 ease-out group-hover:border-foreground/30">
-            <img
-              aria-label={project.name}
-              className="w-full h-full object-cover group-hover:text-underline"
-              src={project.logo}
-            />
-          </div>
-          <span className="text-xs text-muted-foreground">{project.name}</span>
-        </li>
-      ))}
+  <li
+    key={`${project.name}-${index}`}
+    className="group flex shrink-0 flex-col items-center gap-2"
+  >
+    <div className="grid size-16 place-items-center overflow-hidden rounded-2xl border border-border bg-card transition-[border-color] duration-300 ease-out group-hover:border-foreground/30">
+      <img
+        alt={project.name}
+        className="h-full w-full object-cover"
+        src={project.logo}
+      />
+    </div>
+    <span className="text-xs text-muted-foreground group-hover:underline">
+      {project.name}
+    </span>
+  </li>
+))}
+
     </ul>
   )
 }

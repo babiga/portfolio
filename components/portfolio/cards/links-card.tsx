@@ -15,9 +15,9 @@ export function LinksCard() {
   return (
     <div className="flex flex-1 flex-col gap-3">
       <CardLabel>Links</CardLabel>
-      <ul className="grid flex-1 grid-cols-1 content-center gap-2 min-[400px]:grid-cols-2 first:col-span-2">
+      <ul className="grid flex-1 grid-cols-1 content-center gap-2 min-[400px]:grid-cols-2">
         {links.map(link => (
-          <li key={link.label} className="min-w-0">
+          <li key={link.label} className="min-w-0 min-[400px]:first:col-span-2">
             <a
               href={link.href}
               target="_blank"
