@@ -18,7 +18,7 @@ import {
 export const profile = {
   name: 'Baterdene Ochirbal',
   handle: 'babiga',
-  role: 'Full-stack developer',
+  role: 'Full-stack product engineer',
   location: 'Ulaanbaatar, Mongolia',
   timeZone: 'UTC+8',
   address: 'Sukhbaatar 3rd khoroo, Ulaanbaatar, Mongolia, 14252',
