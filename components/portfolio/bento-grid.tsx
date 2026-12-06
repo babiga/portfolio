@@ -6,14 +6,14 @@ export function BentoGrid({ items }: { items: MagicBentoItem[] }) {
   return (
     <MagicBento
       items={items}
-      columns={3}
-      rowHeight={210}
+      columns={4}
+      rowHeight={200}
       gap={15}
       radius={28}
       theme="light"
       glowColor="239, 191, 5"
       enableStars
-      particleCount={55}
+      particleCount={56}
       enableTilt
     />
   )
