@@ -13,24 +13,24 @@ function LinkIcon({ link }: { link: PortfolioLink }) {
 
 export function LinksCard() {
   return (
-    <div className="flex flex-1 flex-col gap-4">
+    <div className="flex flex-1 flex-col gap-3">
       <CardLabel>Links</CardLabel>
-      <ul className="flex flex-col gap-2">
+      <ul className="grid flex-1 grid-cols-1 content-center gap-2 min-[400px]:grid-cols-2">
         {links.map(link => (
-          <li key={link.label}>
+          <li key={link.label} className="min-w-0">
             <a
               href={link.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex min-w-0 items-center gap-3 rounded-xl border bg-card px-3 py-2.5 transition-colors hover:bg-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
+              className="group flex h-full min-w-0 items-center gap-1.5 rounded-xl border bg-card px-2 py-2 transition-colors hover:bg-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
             >
-              <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-muted text-foreground">
+              <span className="flex size-6 shrink-0 items-center justify-center rounded-md bg-muted text-foreground">
                 <LinkIcon link={link} />
               </span>
-              <span className="flex-1 truncate text-sm font-medium">{link.label}</span>
+              <span className="min-w-0 flex-1 truncate text-sm font-medium">{link.label}</span>
               <ExternalLink
                 aria-hidden="true"
-                className="size-4 shrink-0 text-muted-foreground transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                className="size-3.5 shrink-0 text-muted-foreground transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
               />
               <span className="sr-only">(opens in a new tab)</span>
             </a>

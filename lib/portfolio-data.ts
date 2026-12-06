@@ -1,6 +1,7 @@
 import {
   Award,
   Briefcase,
+  Cloud,
   Code2,
   FileText,
   FolderKanban,
@@ -10,7 +11,6 @@ import {
   PenTool,
   Server,
   ShoppingBag,
-  Smartphone,
   Timer,
   type LucideIcon,
 } from 'lucide-react'
@@ -50,11 +50,57 @@ export const stats: { value: string; label: string; icon: LucideIcon }[] = [
   { value: '11,000', label: 'Hours worked', icon: Timer },
 ]
 
-export const skills: { name: string; level: number; icon: LucideIcon }[] = [
-  { name: 'React, Next.js and frontend', level: 100, icon: Code2 },
-  { name: 'Express, TypeScript and backend', level: 100, icon: Server },
-  { name: 'Flutter and mobile apps', level: 95, icon: Smartphone },
-  { name: 'UI/UX and graphic design', level: 80, icon: Palette },
+export const skillGroups: { title: string; icon: LucideIcon; items: string[] }[] = [
+  {
+    title: 'Frontend & Mobile',
+    icon: Code2,
+    items: [
+      'TypeScript',
+      'JavaScript (ES6+)',
+      'React',
+      'Next.js',
+      'Flutter (iOS & Android)',
+      'Tailwind CSS',
+      'Progressive Web Apps',
+    ],
+  },
+  {
+    title: 'Backend & Real-time',
+    icon: Server,
+    items: [
+      'Node.js',
+      'Express.js',
+      'Socket.IO',
+      'REST APIs',
+      'DRM media streaming',
+      'Authentication & anonymous identity',
+    ],
+  },
+  {
+    title: 'Data & DevOps',
+    icon: Cloud,
+    items: [
+      'PostgreSQL',
+      'Prisma',
+      'Firebase',
+      'Docker',
+      'Nginx',
+      'PM2',
+      'Linux server administration',
+      'Vercel',
+      'CI/CD',
+    ],
+  },
+  {
+    title: 'Product & Design',
+    icon: Palette,
+    items: [
+      'End-to-end product ownership',
+      'UX/UI design (Figma)',
+      'Technical SEO',
+      'Community & moderation architecture',
+    ],
+  },
 ]
 
 export const interests: { label: string; icon: LucideIcon }[] = [
