@@ -17,7 +17,7 @@ const logoMask = (src: string): CSSProperties => ({
   WebkitMaskPosition: 'center',
 })
 
-function ProjectList({ items, duplicate = false }: { items: Project[]; duplicate?: boolean }) {
+ffunction ProjectList({ items, duplicate = false }: { items: Project[]; duplicate?: boolean }) {
   return (
     <ul
       aria-label={duplicate ? undefined : 'Projects'}
@@ -25,26 +25,29 @@ function ProjectList({ items, duplicate = false }: { items: Project[]; duplicate
       className="flex shrink-0 gap-6 pr-6"
     >
       {items.map((project, index) => (
-  <li
-    key={`${project.name}-${index}`}
-    className="group flex shrink-0 flex-col items-center gap-2"
-  >
-    <div className="grid size-16 place-items-center overflow-hidden rounded-2xl border border-border bg-card transition-[border-color] duration-300 ease-out group-hover:border-foreground/30">
-      <img
-        alt={project.name}
-        className="h-full w-full object-cover"
-        src={project.logo}
-      />
-    </div>
-    <span className="text-xs text-muted-foreground group-hover:underline">
-      {project.name}
-    </span>
-  </li>
-))}
-
+        <li key={`${project.name}-${index}`} className="shrink-0">
+          <a
+            href={project.href} // Swap for your link property or remove if not a link
+            tabIndex={duplicate ? -1 : undefined}
+            className="group/item flex flex-col items-center gap-2 focus-visible:outline-none"
+          >
+            <div className="grid size-16 place-items-center overflow-hidden rounded-2xl border border-border bg-card transition-[border-color] duration-300 ease-out group-hover/item:border-foreground/30 group-focus-visible/item:border-foreground/30">
+              <img
+                alt={project.name}
+                className="h-full w-full object-cover"
+                src={project.logo}
+              />
+            </div>
+            <span className="text-xs text-muted-foreground underline-offset-4 group-hover/item:underline group-focus-visible/item:underline">
+              {project.name}
+            </span>
+          </a>
+        </li>
+      ))}
     </ul>
   )
 }
+
 
 export function ProjectsCard() {
   const copies = Math.ceil(MIN_TRACK_ITEMS / projects.length)
