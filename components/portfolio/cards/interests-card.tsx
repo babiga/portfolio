@@ -5,7 +5,7 @@ const TILE_STAGGER_MS = 90
 
 export function InterestsCard() {
   return (
-    <div className="flex flex-1 flex-col justify-between gap-4">
+    <div className="flex flex-col gap-4">
       <CardLabel>Interests</CardLabel>
       <ul className="grid grid-cols-1 gap-2 min-[360px]:grid-cols-2">
         {interests.map(({ label, icon: Icon }, index) => (
