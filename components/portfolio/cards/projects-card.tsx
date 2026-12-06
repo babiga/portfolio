@@ -17,7 +17,7 @@ const logoMask = (src: string): CSSProperties => ({
   WebkitMaskPosition: 'center',
 })
 
-ffunction ProjectList({ items, duplicate = false }: { items: Project[]; duplicate?: boolean }) {
+function ProjectList({ items, duplicate = false }: { items: Project[]; duplicate?: boolean }) {
   return (
     <ul
       aria-label={duplicate ? undefined : 'Projects'}
