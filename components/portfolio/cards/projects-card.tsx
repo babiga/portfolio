@@ -26,14 +26,13 @@ function ProjectList({ items, duplicate = false }: { items: Project[]; duplicate
     >
       {items.map((project, index) => (
         <li key={`${project.name}-${index}`} className="flex shrink-0 flex-col items-center gap-2">
-          <span className="grid size-16 place-items-center rounded-2xl border border-border bg-card transition-[border-color,transform] duration-300 ease-out group-hover:border-foreground/30 motion-safe:hover:scale-110">
-            <span
-              role="img"
+          <div className="grid size-16 place-items-center rounded-2xl border border-border bg-card transition-[border-color,transform] duration-300 ease-out group-hover:border-foreground/30 motion-safe:hover:scale-110">
+            <img
               aria-label={project.name}
-              className="size-8 bg-primary"
-              style={logoMask(project.logo)}
+              className="size-8"
+              src={project.logo}
             />
-          </span>
+          </div>
           <span className="text-xs text-muted-foreground">{project.name}</span>
         </li>
       ))}
