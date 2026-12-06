@@ -24,9 +24,9 @@ export const profile = {
   address: 'Sukhbaatar 3rd khoroo, Ulaanbaatar, Mongolia, 14252',
   email: 'babiga88@gmail.com',
   phone: '+976 99211730',
-  cvUrl: 'https://babiga.github.io/babiga_cv_2026.pdf',
+  cvUrl: '/Babiga_Fullstack_Product_Engineer_CV.pdf',
   photoUrl:
-    'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/babiga-lnKVA1g3c2iyznom4dARgFtYwSxfyk.jpg',
+    'babiga.jpg',
 }
 
 export type PortfolioLink = {
@@ -110,9 +110,11 @@ export const interests: { label: string; icon: LucideIcon }[] = [
   { label: 'Designing', icon: PenTool },
 ]
 
-// Placeholder logos: replace with your own project logos in /public/logos.
 export const projects: { name: string; logo: string }[] = [
-  { name: 'Project 01', logo: '/logos/nextdotjs.svg' },
-  { name: 'Project 02', logo: '/logos/react.svg' },
-  { name: 'Project 03', logo: '/logos/flutter.svg' },
+  { name: 'Nyatwork', logo: '/logos/nyatwork-logo.png' },
+  { name: 'Cineger', logo: '/logos/cineger-logo.png' },
+  { name: 'Effictiv', logo: '/logos/effictiv-logo.png' },
+  { name: 'Hubwyn', logo: '/logos/hubwyn-logo.png' },
+  { name: 'Khurs', logo: '/logos/khurs-logo.png' },
+  { name: 'UFE Training', logo: '/logos/ufe-logo.png' },
 ]
