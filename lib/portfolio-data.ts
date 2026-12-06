@@ -1,8 +1,17 @@
 import {
+  Award,
+  Briefcase,
+  Cloud,
+  Code2,
+  FileText,
+  FolderKanban,
   GitPullRequest,
   Layers,
+  Palette,
   PenTool,
+  Server,
   ShoppingBag,
+  Timer,
   type LucideIcon,
 } from 'lucide-react'
 
@@ -18,25 +27,80 @@ export const profile = {
   cvUrl: 'https://babiga.github.io/babiga_cv_2026.pdf',
   photoUrl:
     'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/babiga-lnKVA1g3c2iyznom4dARgFtYwSxfyk.jpg',
-  socials: [
-    { label: 'Facebook', href: 'https://www.facebook.com/babigaa' },
-    { label: 'Tumblr', href: 'https://babiga.tumblr.com' },
-    { label: 'SoundCloud', href: 'https://soundcloud.com/babiga' },
-  ],
 }
 
-export const stats: { value: string; label: string }[] = [
-  { value: '5', label: 'Years employed' },
-  { value: '22', label: 'Projects' },
-  { value: '8+', label: 'Years experience' },
-  { value: '11,000', label: 'Hours worked' },
+export type PortfolioLink = {
+  label: string
+  href: string
+  logo?: string
+  icon?: LucideIcon
+}
+
+export const links: PortfolioLink[] = [
+  { label: 'Facebook', href: 'https://www.facebook.com/babigaa', logo: '/logos/facebook.svg' },
+  { label: 'Tumblr', href: 'https://babiga.tumblr.com', logo: '/logos/tumblr.svg' },
+  { label: 'SoundCloud', href: 'https://soundcloud.com/babiga', logo: '/logos/soundcloud.svg' },
+  { label: 'CV', href: profile.cvUrl, icon: FileText },
 ]
 
-export const skills: { name: string; level: number }[] = [
-  { name: 'React, Next.js and frontend', level: 100 },
-  { name: 'Express, TypeScript and backend', level: 100 },
-  { name: 'Flutter and mobile apps', level: 95 },
-  { name: 'UI/UX and graphic design', level: 80 },
+export const stats: { value: string; label: string; icon: LucideIcon }[] = [
+  { value: '5', label: 'Years employed', icon: Briefcase },
+  { value: '22', label: 'Projects', icon: FolderKanban },
+  { value: '8+', label: 'Years experience', icon: Award },
+  { value: '11,000', label: 'Hours worked', icon: Timer },
+]
+
+export const skillGroups: { title: string; icon: LucideIcon; items: string[] }[] = [
+  {
+    title: 'Frontend & Mobile',
+    icon: Code2,
+    items: [
+      'TypeScript',
+      'JavaScript (ES6+)',
+      'React',
+      'Next.js',
+      'Flutter (iOS & Android)',
+      'Tailwind CSS',
+      'Progressive Web Apps',
+    ],
+  },
+  {
+    title: 'Backend & Real-time',
+    icon: Server,
+    items: [
+      'Node.js',
+      'Express.js',
+      'Socket.IO',
+      'REST APIs',
+      'DRM media streaming',
+      'Authentication & anonymous identity',
+    ],
+  },
+  {
+    title: 'Data & DevOps',
+    icon: Cloud,
+    items: [
+      'PostgreSQL',
+      'Prisma',
+      'Firebase',
+      'Docker',
+      'Nginx',
+      'PM2',
+      'Linux server administration',
+      'Vercel',
+      'CI/CD',
+    ],
+  },
+  {
+    title: 'Product & Design',
+    icon: Palette,
+    items: [
+      'End-to-end product ownership',
+      'UX/UI design (Figma)',
+      'Technical SEO',
+      'Community & moderation architecture',
+    ],
+  },
 ]
 
 export const interests: { label: string; icon: LucideIcon }[] = [

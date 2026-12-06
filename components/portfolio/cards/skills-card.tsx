@@ -1,26 +1,42 @@
 import { CardLabel } from '@/components/portfolio/card-label'
-import { skills } from '@/lib/portfolio-data'
+import { skillGroups } from '@/lib/portfolio-data'
+
+const GROUP_STAGGER_MS = 120
 
 export function SkillsCard() {
   return (
-    <div className="flex flex-1 flex-col justify-between gap-4">
+    <div className="flex flex-1 flex-col gap-4">
       <CardLabel>Skills</CardLabel>
-      <ul className="flex flex-1 flex-col justify-center gap-5">
-        {skills.map((skill, index) => (
-          <li key={skill.name} className="flex flex-col gap-2">
-            <div className="flex items-baseline justify-between gap-3 text-sm">
-              <span className="leading-snug">{skill.name}</span>
-              <span className="shrink-0 text-muted-foreground tabular-nums">{skill.level}%</span>
-            </div>
-            <div className="h-1.5 overflow-hidden rounded-full bg-foreground/10">
-              <div
-                className="h-full origin-left rounded-full bg-primary motion-safe:animate-grow-x"
-                style={{ width: `${skill.level}%`, animationDelay: `${index * 120}ms` }}
-              />
-            </div>
-          </li>
-        ))}
-      </ul>
+      <div className="flex flex-1 flex-col justify-center gap-5">
+        {skillGroups.map((group, groupIndex) => {
+          const Icon = group.icon
+
+          return (
+            <section
+              key={group.title}
+              className="flex flex-col gap-2.5 motion-safe:animate-fade-up"
+              style={{ animationDelay: `${groupIndex * GROUP_STAGGER_MS}ms` }}
+            >
+              <h3 className="flex items-center gap-2 text-sm font-medium">
+                <span className="grid size-7 shrink-0 place-items-center rounded-md bg-muted">
+                  <Icon aria-hidden="true" className="size-3.5" />
+                </span>
+                {group.title}
+              </h3>
+              <ul className="flex flex-wrap gap-1.5">
+                {group.items.map((item) => (
+                  <li
+                    key={item}
+                    className="rounded-md border bg-background px-2 py-1 text-xs leading-snug text-foreground/80"
+                  >
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )
+        })}
+      </div>
     </div>
   )
 }

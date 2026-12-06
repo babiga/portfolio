@@ -27,20 +27,6 @@ export function ContactCard() {
           {profile.address}
         </li>
       </ul>
-      <ul className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
-        {profile.socials.map(social => (
-          <li key={social.label}>
-            <a
-              href={social.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-muted-foreground underline-offset-4 transition-colors hover:text-primary hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-            >
-              {social.label}
-            </a>
-          </li>
-        ))}
-      </ul>
     </div>
   )
 }

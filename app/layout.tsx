@@ -14,7 +14,7 @@ const geist = Geist({
 })
 
 export const metadata: Metadata = {
-  title: 'Baterdene Ochirbal (babiga) | Full-stack developer',
+  title: 'Baterdene Ochirbal (babiga) | Full-stack product engineer',
   description:
     'Portfolio of Baterdene Ochirbal (babiga), a full-stack developer in Ulaanbaatar, Mongolia, building web and mobile products with React, Next.js, Express, and Flutter.',
   keywords: [
@@ -47,8 +47,8 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  colorScheme: 'dark',
-  themeColor: '#0e1b26',
+  colorScheme: 'light',
+  themeColor: '#ffffff',
 }
 
 export default function RootLayout({
