@@ -6,18 +6,18 @@ const STAT_STAGGER_MS = 100
 export function StatsCard() {
   return (
     <div
-      className="absolute inset-0 flex flex-col gap-3 bg-cover bg-center p-[var(--mb-pad)]"
+      className="absolute inset-0 flex flex-col justify-between gap-4 bg-cover bg-center p-[var(--mb-pad)]"
       style={{ backgroundImage: "url('/gradient-gold.jpeg')" }}
     >
       <CardLabel>Track record</CardLabel>
-      <dl className="grid flex-1 grid-cols-2 grid-rows-2 [&>div]:border-foreground/5 [&>div:nth-child(even)]:border-l [&>div:nth-child(n+3)]:border-t">
+      <dl className="grid grid-cols-2 [&>div]:border-border [&>div:nth-child(even)]:border-l [&>div:nth-child(n+3)]:border-t">
         {stats.map(({ label, value, icon: Icon }, index) => (
           <div
             key={label}
-            className="flex min-w-0 flex-col justify-center gap-1.5 px-4 py-2 odd:pl-0 even:pr-0 motion-safe:animate-fade-up"
+            className="flex flex-col gap-2 px-3 py-3 odd:pl-0 even:pl-5 motion-safe:animate-fade-up"
             style={{ animationDelay: `${index * STAT_STAGGER_MS}ms` }}
           >
-            <dd className="font-display text-[28px] font-semibold leading-none tracking-tight text-primary tabular-nums">
+            <dd className="font-display text-xl font-semibold leading-none tracking-tight text-primary tabular-nums">
               {value}
             </dd>
             <dt className="flex items-center gap-1.5 text-sm leading-snug text-muted-foreground">

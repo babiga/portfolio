@@ -45,9 +45,9 @@ export const links: PortfolioLink[] = [
 ]
 
 export const stats: { value: string; label: string; icon: LucideIcon }[] = [
-  { value: '8+', label: 'Years experience', icon: Award },
-  { value: '22', label: 'Projects', icon: FolderKanban },
   { value: '5', label: 'Years employed', icon: Briefcase },
+  { value: '22', label: 'Projects', icon: FolderKanban },
+  { value: '8+', label: 'Years experience', icon: Award },
   { value: '11,000', label: 'Hours worked', icon: Timer },
 ]
 
