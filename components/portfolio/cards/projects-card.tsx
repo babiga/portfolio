@@ -1,3 +1,4 @@
+import { ChevronRight } from 'lucide-react'
 import { CardLabel } from '@/components/portfolio/card-label'
 import { projects } from '@/lib/projects-data'
 
@@ -41,7 +42,10 @@ export function ProjectsCard() {
     <div className="flex flex-1 flex-col justify-between gap-4">
       <div className="flex items-center justify-between gap-3">
         <CardLabel>Projects</CardLabel>
-        <span className="text-xs text-muted-foreground">view all &gt;</span>
+        <span className="inline-flex items-center gap-1 text-xs text-muted-foreground">
+          View
+          <ChevronRight className="size-3.5" aria-hidden="true" />
+        </span>
       </div>
       <div className="overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
         <div className="flex w-max motion-safe:animate-marquee">
