@@ -26,7 +26,7 @@ export type PortfolioProject = {
 // Use device: 'mobile' for phone screenshots (for example, 390 × 844).
 const emptyCover = (name: string): ProjectCover => ({
   id: 'cover', src: null, alt: `${name} — cover image`,
-  device: 'desktop', width: 1500, height: 500,
+  device: 'desktop', width: 1810, height: 1000,
 })
 
 export const projects: PortfolioProject[] = [
