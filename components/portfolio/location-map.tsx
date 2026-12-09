@@ -38,7 +38,7 @@ export function LocationMap() {
     <div
       role="region"
       aria-label="Улаанбаатарын газрын зураг. Сүхбаатарын талбайг улаан хатгуураар тэмдэглэв."
-      className="absolute inset-0 bg-muted/60 [&_.maplibregl-ctrl-bottom-right]:top-12 [&_.maplibregl-ctrl-bottom-right]:bottom-auto"
+      className="absolute inset-0 z-0 bg-muted/60"
     >
       <MapBoundary>
         <Map
@@ -47,7 +47,7 @@ export function LocationMap() {
           theme="light"
           styles={MAP_STYLES}
           interactive
-          attributionControl={{ compact: false }}
+          attributionControl={{ compact: true }}
           canvasContextAttributes={{ antialias: true }}
         >
           <MapMarker
