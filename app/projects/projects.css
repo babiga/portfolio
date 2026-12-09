@@ -35,32 +35,43 @@
 .projects-dock__panel [data-active] [data-dock-face] { box-shadow: 0 0 0 2px #efbf05, 0 3px 10px rgb(24 24 27 / .12); }
 .project-showcase {
   --project-logo-size: clamp(72px, 8vw, 112px);
+  --project-logo-overlap: calc(var(--project-logo-size) / 3);
   scroll-margin-top: 24px;
   min-width: 0;
 }
 .project-showcase__header {
   display: grid;
   grid-template-columns: var(--project-logo-size) minmax(0, 1fr);
-  align-items: end;
+  align-items: start;
   column-gap: clamp(12px, 2vw, 20px);
   position: relative;
-  margin-top: calc(var(--project-logo-size) / -2);
+  margin-top: calc(-1 * var(--project-logo-overlap));
   padding: 0 var(--showcase-inset) 24px;
 }
+.project-showcase__header:has(.project-showcase__website) { grid-template-columns: var(--project-logo-size) minmax(0, 1fr) auto; }
 .project-showcase__logo {
   display: block;
   width: var(--project-logo-size);
   height: var(--project-logo-size);
   border: 5px solid var(--card);
-  border-radius: 50%;
+  border-radius: var(--radius-3xl);
   background: var(--card);
   object-fit: contain;
   box-shadow: 0 1px 4px rgb(24 24 27 / .08);
 }
-.project-showcase__name {
+.project-showcase__details {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 6px;
   align-self: center;
-  margin-top: calc(var(--project-logo-size) / 2);
+  margin-top: var(--project-logo-overlap);
 }
+.project-showcase__description { color: var(--muted-foreground); font-size: 14px; line-height: 1.6; overflow-wrap: anywhere; white-space: pre-line; }
+.project-showcase__website { display: grid; place-items: center; align-self: center; width: 44px; height: 44px; margin-top: var(--project-logo-overlap); border: 1px solid var(--border); border-radius: var(--radius-xl); color: var(--muted-foreground); transition: color 150ms cubic-bezier(.22, 1, .36, 1), background-color 150ms cubic-bezier(.22, 1, .36, 1); }
+.project-showcase__website:hover { color: var(--foreground); background: var(--muted); }
+.project-showcase__website:active { transform: scale(.98); }
+.project-showcase__website:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
 .project-showcase__cover {
   display: grid;
   place-items: center;

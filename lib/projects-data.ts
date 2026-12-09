@@ -14,11 +14,15 @@ export type ProjectCover = Omit<ProjectImage, 'src'> & { src: string | null }
 export type PortfolioProject = {
   slug: string
   name: string
+  description?: string
+  url?: string
   logo: string
   cover: ProjectCover
   media: ProjectImage[]
 }
 
+// Set description and url on any project to show its summary and website link.
+// Leave them empty to hide them.
 // Add the original image URL and dimensions here when a cover is ready.
 // Media uses the same fields, with a unique id and a non-empty src:
 // { id: 'home', src: '/projects/example/home.webp', alt: 'Home screen',
@@ -30,7 +34,7 @@ const emptyCover = (name: string): ProjectCover => ({
 })
 
 export const projects: PortfolioProject[] = [
-  { slug: 'nyatwork', name: 'Nyatwork - n3t', logo: '/logos/nyatwork-logo.png', cover: {
+  { slug: 'nyatwork', name: 'Nyatwork - n3t', description: '', url: '', logo: '/logos/nyatwork-logo.png', cover: {
   id: 'cover', src: "/projects/nyatwork/cover.png", alt: `Nyatwork — cover image`,
   device: 'desktop', width: 2000, height: 1000,
 }, media: [
@@ -47,11 +51,11 @@ export const projects: PortfolioProject[] = [
   device: 'mobile', width: 432, height: 768,
 },
 ] },
-  { slug: 'cineger', name: 'Cineger', logo: '/logos/cineger-logo.png', cover: emptyCover('Cineger'), media: [] },
-  { slug: 'effictiv', name: 'Effictiv', logo: '/logos/effictiv-logo.png', cover: emptyCover('Effictiv'), media: [] },
-  { slug: 'hubwyn', name: 'Hubwyn', logo: '/logos/hubwyn-logo.png', cover: emptyCover('Hubwyn'), media: [] },
-  { slug: 'khurs', name: 'Khurs', logo: '/logos/khurs-logo.png', cover: emptyCover('Khurs'), media: [] },
-  { slug: 'ufe-training', name: 'UFE Training', logo: '/logos/ufe-logo.png', cover: emptyCover('UFE Training'), media: [] },
+  { slug: 'cineger', name: 'Cineger', description: '', url: '', logo: '/logos/cineger-logo.png', cover: emptyCover('Cineger'), media: [] },
+  { slug: 'effictiv', name: 'Effictiv', description: '', url: '', logo: '/logos/effictiv-logo.png', cover: emptyCover('Effictiv'), media: [] },
+  { slug: 'hubwyn', name: 'Hubwyn', description: '', url: '', logo: '/logos/hubwyn-logo.png', cover: emptyCover('Hubwyn'), media: [] },
+  { slug: 'khurs', name: 'Khurs', description: '', url: '', logo: '/logos/khurs-logo.png', cover: emptyCover('Khurs'), media: [] },
+  { slug: 'ufe-training', name: 'UFE Training', description: '', url: '', logo: '/logos/ufe-logo.png', cover: emptyCover('UFE Training'), media: [] },
 ]
 
 export function projectMediaHref(slug: string, mediaId: string) {
