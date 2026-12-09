@@ -46,7 +46,7 @@ export function LocationMap() {
           zoom={10}
           theme="light"
           styles={MAP_STYLES}
-          interactive={false}
+          interactive
           attributionControl={{ compact: true }}
           canvasContextAttributes={{ antialias: true }}
         >
