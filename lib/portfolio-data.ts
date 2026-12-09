@@ -51,10 +51,13 @@ export const stats: { value: string; label: string; icon: LucideIcon }[] = [
   { value: '11,000', label: 'Hours worked', icon: Timer },
 ]
 
-export const skillGroups: { title: string; icon: LucideIcon; items: string[] }[] = [
+export type SkillTone = 'frontend' | 'backend' | 'data' | 'product'
+
+export const skillGroups: { title: string; icon: LucideIcon; tone: SkillTone; items: string[] }[] = [
   {
     title: 'Frontend & Mobile',
     icon: Code2,
+    tone: 'frontend',
     items: [
       'TypeScript',
       'JavaScript (ES6+)',
@@ -68,6 +71,7 @@ export const skillGroups: { title: string; icon: LucideIcon; items: string[] }[]
   {
     title: 'Backend & Real-time',
     icon: Server,
+    tone: 'backend',
     items: [
       'Node.js',
       'Express.js',
@@ -80,6 +84,7 @@ export const skillGroups: { title: string; icon: LucideIcon; items: string[] }[]
   {
     title: 'Data & DevOps',
     icon: Cloud,
+    tone: 'data',
     items: [
       'PostgreSQL',
       'Prisma',
@@ -95,6 +100,7 @@ export const skillGroups: { title: string; icon: LucideIcon; items: string[] }[]
   {
     title: 'Product & Design',
     icon: Palette,
+    tone: 'product',
     items: [
       'End-to-end product ownership',
       'UX/UI design (Figma)',
@@ -104,11 +110,11 @@ export const skillGroups: { title: string; icon: LucideIcon; items: string[] }[]
   },
 ]
 
-export const interests: { label: string; icon: LucideIcon }[] = [
-  { label: 'E-commerce projects', icon: ShoppingBag },
-  { label: 'B2B SaaS', icon: Layers },
-  { label: 'Open source', icon: GitPullRequest },
-  { label: 'Designing', icon: PenTool },
+export const interests: { label: string; icon: LucideIcon; iconClassName: string }[] = [
+  { label: 'E-commerce projects', icon: ShoppingBag, iconClassName: 'text-interest-commerce' },
+  { label: 'B2B SaaS', icon: Layers, iconClassName: 'text-interest-saas' },
+  { label: 'Open source', icon: GitPullRequest, iconClassName: 'text-interest-oss' },
+  { label: 'Designing', icon: PenTool, iconClassName: 'text-interest-design' },
 ]
 
 export const projects: { name: string; logo: string }[] = [

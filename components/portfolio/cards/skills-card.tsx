@@ -1,7 +1,14 @@
 import { CardLabel } from '@/components/portfolio/card-label'
-import { skillGroups } from '@/lib/portfolio-data'
+import { skillGroups, type SkillTone } from '@/lib/portfolio-data'
 
 const GROUP_STAGGER_MS = 120
+
+const TONE_CLASSNAMES: Record<SkillTone, string> = {
+  frontend: 'bg-skill-frontend',
+  backend: 'bg-skill-backend',
+  data: 'bg-skill-data',
+  product: 'bg-skill-product',
+}
 
 export function SkillsCard() {
   return (
@@ -18,7 +25,9 @@ export function SkillsCard() {
               style={{ animationDelay: `${groupIndex * GROUP_STAGGER_MS}ms` }}
             >
               <h3 className="flex items-center gap-2 text-sm font-medium">
-                <span className="grid size-7 shrink-0 place-items-center rounded-md bg-muted">
+                <span
+                  className={`grid size-7 shrink-0 place-items-center rounded-md text-white ${TONE_CLASSNAMES[group.tone]}`}
+                >
                   <Icon aria-hidden="true" className="size-3.5" />
                 </span>
                 {group.title}

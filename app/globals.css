@@ -48,6 +48,14 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
+  --color-skill-frontend: var(--skill-frontend);
+  --color-skill-backend: var(--skill-backend);
+  --color-skill-data: var(--skill-data);
+  --color-skill-product: var(--skill-product);
+  --color-interest-commerce: var(--interest-commerce);
+  --color-interest-saas: var(--interest-saas);
+  --color-interest-oss: var(--interest-oss);
+  --color-interest-design: var(--interest-design);
 }
 
 @keyframes fade-up {
@@ -113,6 +121,14 @@
   --sidebar-accent-foreground: oklch(0.205 0 0);
   --sidebar-border: oklch(0.922 0 0);
   --sidebar-ring: oklch(0.708 0 0);
+  --skill-frontend: oklch(0.852 0.199 91.936);
+  --skill-backend: oklch(0.765 0.177 163.223);
+  --skill-data: oklch(0.746 0.16 232.661);
+  --skill-product: oklch(0.718 0.202 349.761);
+  --interest-commerce: oklch(0.637 0.237 25.331);
+  --interest-saas: oklch(0.705 0.213 47.604);
+  --interest-oss: oklch(0.606 0.25 293.752);
+  --interest-design: oklch(0.86 0.21 135);
 }
 
 @layer base {
