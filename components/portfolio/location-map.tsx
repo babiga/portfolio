@@ -47,7 +47,7 @@ export function LocationMap() {
           theme="light"
           styles={MAP_STYLES}
           interactive
-          attributionControl={{ compact: true }}
+          attributionControl={{ compact: false }}
           canvasContextAttributes={{ antialias: true }}
         >
           <MapMarker
