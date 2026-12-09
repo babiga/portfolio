@@ -53,7 +53,7 @@ export function ProjectLightbox() {
     <Dialog.Root open={open} onOpenChange={(nextOpen) => { if (!nextOpen) close() }}>
       <Dialog.Portal>
         <Dialog.Backdrop className="project-lightbox__backdrop" />
-        <Dialog.Popup className="project-lightbox" lang="mn" initialFocus={closeRef}
+        <Dialog.Popup className="project-lightbox" lang="en" initialFocus={closeRef}
           onKeyDownCapture={(event) => {
             if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return
             if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
@@ -68,13 +68,13 @@ export function ProjectLightbox() {
                 <Dialog.Title className="truncate font-display text-lg font-semibold">{project.name}</Dialog.Title>
                 <Dialog.Description className="mt-1 truncate text-xs text-muted-foreground">{image.alt}</Dialog.Description>
               </div>
-              <Dialog.Close render={<Button ref={closeRef} variant="outline" size="sm" />}><X aria-hidden="true" />Хаах</Dialog.Close>
+              <Dialog.Close render={<Button ref={closeRef} variant="outline" size="sm" />}><X aria-hidden="true" />Close</Dialog.Close>
             </header>
             <div className="project-lightbox__stage"><DeviceFrame key={`${project.slug}-${image.id}`} image={image} expanded /></div>
             <footer className="project-lightbox__footer">
-              <Button variant="ghost" size="sm" disabled={index === 0} onClick={() => navigate(-1)} aria-label="Өмнөх зураг"><ChevronLeft aria-hidden="true" /><span className="hidden sm:inline">Өмнөх</span></Button>
+              <Button variant="ghost" size="sm" disabled={index === 0} onClick={() => navigate(-1)} aria-label="Previous image"><ChevronLeft aria-hidden="true" /><span className="hidden sm:inline">Previous</span></Button>
               <span className="text-xs tabular-nums text-muted-foreground" aria-live="polite" aria-atomic="true">{index + 1} / {project.media.length}</span>
-              <Button variant="ghost" size="sm" disabled={index === project.media.length - 1} onClick={() => navigate(1)} aria-label="Дараах зураг"><span className="hidden sm:inline">Дараах</span><ChevronRight aria-hidden="true" /></Button>
+              <Button variant="ghost" size="sm" disabled={index === project.media.length - 1} onClick={() => navigate(1)} aria-label="Next image"><span className="hidden sm:inline">Next</span><ChevronRight aria-hidden="true" /></Button>
             </footer>
           </>}
         </Dialog.Popup>

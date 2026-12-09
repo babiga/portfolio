@@ -21,12 +21,12 @@ export type PortfolioProject = {
 
 // Add the original image URL and dimensions here when a cover is ready.
 // Media uses the same fields, with a unique id and a non-empty src:
-// { id: 'home', src: '/projects/example/home.webp', alt: 'Нүүр дэлгэц',
+// { id: 'home', src: '/projects/example/home.webp', alt: 'Home screen',
 //   device: 'desktop', width: 1440, height: 900 }
 // Use device: 'mobile' for phone screenshots (for example, 390 × 844).
 const emptyCover = (name: string): ProjectCover => ({
-  id: 'cover', src: null, alt: `${name} — нүүр зураг`,
-  device: 'desktop', width: 1440, height: 900,
+  id: 'cover', src: null, alt: `${name} — cover image`,
+  device: 'desktop', width: 1500, height: 500,
 })
 
 export const projects: PortfolioProject[] = [

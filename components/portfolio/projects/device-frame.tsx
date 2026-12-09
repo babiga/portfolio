@@ -29,12 +29,14 @@ export function DeviceFrame({ image, expanded = false, priority = false, placeho
       )}
       <div className="device-frame__screen">
         {image.src && failedSrc !== image.src ? (
-          <img src={image.src} alt={image.alt} width={image.width} height={image.height}
+          <img ref={(element) => {
+              if (element?.complete && !element.naturalWidth) setFailedSrc(image.src)
+            }} src={image.src} alt={image.alt} width={image.width} height={image.height}
             loading={priority || expanded ? 'eager' : 'lazy'} decoding="async" draggable={false}
             onError={() => setFailedSrc(image.src)} />
         ) : (
           <div className="device-frame__placeholder">
-            {image.src ? <span className="p-4 text-center text-xs text-muted-foreground" role="img" aria-label={image.alt}>Зураг ачаалагдсангүй</span> : placeholder}
+            {image.src ? <span className="p-4 text-center text-xs text-muted-foreground" role="img" aria-label={image.alt}>Unable to load image</span> : placeholder}
           </div>
         )}
       </div>

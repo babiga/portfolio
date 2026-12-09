@@ -8,28 +8,28 @@ import { ProjectLightbox } from '@/components/portfolio/projects/project-lightbo
 import './projects.css'
 
 export const metadata: Metadata = {
-  title: 'Бүтээлүүд — Baterdene Ochirbal',
-  description: 'Baterdene Ochirbal-ийн бүтээлүүд, дэлгэцийн зураг болон медиа галерей.',
+  title: 'Projects — Baterdene Ochirbal',
+  description: 'Projects by Baterdene Ochirbal, with screenshots and media galleries.',
 }
 
 export default function ProjectsPage() {
   return (
-    <main className="projects-shell" lang="mn">
-      <nav className="projects-nav" aria-label="Хуудасны холбоос">
-        <Link href="/" className="projects-home-link"><ArrowLeft className="size-4" aria-hidden="true" />Нүүр хуудас</Link>
+    <main className="projects-shell" lang="en">
+      <nav className="projects-nav" aria-label="Page navigation">
+        <Link href="/" className="projects-home-link"><ArrowLeft className="size-4" aria-hidden="true" />Back home</Link>
         <span className="text-xs tracking-wide text-muted-foreground">babiga / portfolio</span>
       </nav>
       <header className="projects-intro">
-        <p className="mb-4 text-xs font-medium tracking-[0.16em] text-muted-foreground">БҮТЭЭЛИЙН ЦУГЛУУЛГА</p>
-        <h1 className="font-display text-5xl font-semibold tracking-tight sm:text-7xl">Бүтээлүүд<span className="text-foreground/25">.</span></h1>
-        <p className="mt-5 max-w-md text-sm leading-7 text-muted-foreground sm:text-base">Миний бүтээсэн бүтээгдэхүүнүүдийн өнгө төрх, дэлгэцүүд, жижиг деталиуд.</p>
+        <p className="mb-4 text-xs font-medium tracking-[0.16em] text-muted-foreground">SELECTED WORK</p>
+        <h1 className="font-display text-5xl font-semibold tracking-tight sm:text-7xl">Projects<span className="text-foreground/25">.</span></h1>
+        <p className="mt-5 max-w-md text-sm leading-7 text-muted-foreground sm:text-base">A collection of products I’ve built, and a closer look at the details.</p>
       </header>
       <div className="projects-list">
         {projects.map((project, index) => <ProjectShowcase key={project.slug} project={project} index={index} />)}
       </div>
       <footer className="projects-footer">
         <span className="text-sm text-muted-foreground">Baterdene Ochirbal</span>
-        <Link href="/" className="projects-home-link"><ArrowUpLeft className="size-4" aria-hidden="true" />Нүүр хуудас</Link>
+        <Link href="/" className="projects-home-link"><ArrowUpLeft className="size-4" aria-hidden="true" />Back home</Link>
       </footer>
       <Suspense fallback={null}><ProjectLightbox /></Suspense>
     </main>
