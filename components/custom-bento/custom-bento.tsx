@@ -184,8 +184,9 @@ const CARD_CLASS =
   'custom-bento__card relative box-border isolate flex h-full w-full select-none flex-col overflow-hidden rounded-[var(--cb-radius)] text-[color:var(--cb-ink)] no-underline outline-none [background:var(--cb-surface)] [box-shadow:var(--cb-shadow)] [transform:perspective(900px)_translate3d(var(--cb-tx,0px),var(--cb-ty,0px),0)_rotateX(var(--cb-rx,0deg))_rotateY(var(--cb-ry,0deg))_scale(var(--cb-press,1))] data-[clickable]:cursor-pointer focus-visible:[box-shadow:var(--cb-shadow),0_0_0_2px_var(--cb-focus)]';
 const IMAGE_CLASS = 'pointer-events-none absolute inset-0 z-0 h-full w-full object-cover';
 const SCRIM_CLASS = 'pointer-events-none absolute inset-0 z-0';
-const LIGHT_CLASS = 'pointer-events-none absolute inset-0 z-[1] rounded-[inherit]';
-const STARS_CLASS = 'pointer-events-none absolute inset-0 z-[1] block h-full w-full';
+// Project covers and media have opaque surfaces; keep decorative effects above them.
+const LIGHT_CLASS = 'custom-bento__spotlight pointer-events-none absolute inset-0 z-[3] rounded-[inherit]';
+const STARS_CLASS = 'custom-bento__particles pointer-events-none absolute inset-0 z-[3] block h-full w-full';
 const RIM_CLASS =
   'pointer-events-none absolute inset-0 z-[3] rounded-[inherit] [box-shadow:inset_0_0_0_1px_var(--cb-edge),inset_0_1px_0_var(--cb-highlight)]';
 const BORDER_CLASS = 'pointer-events-none absolute inset-0 z-[4] box-border rounded-[inherit] p-px';

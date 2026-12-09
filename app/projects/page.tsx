@@ -24,6 +24,14 @@ export default function ProjectsPage() {
         className="projects-list"
         columns={1}
         rowHeight={0}
+        theme="light"
+        glowColor="239, 191, 5"
+        enableBorderGlow
+        enableSpotlight
+        enableStars
+        particleCount={33}
+        enableTilt
+        clickEffect
         items={projects.map((project, index) => ({
           id: project.slug,
           colSpan: 1,
