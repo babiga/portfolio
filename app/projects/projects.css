@@ -4,14 +4,6 @@
   padding-block: 28px 32px;
 }
 
-.projects-nav, .projects-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-}
-
-.projects-nav { padding-block: 8px; }
 .projects-home-link {
   display: inline-flex;
   align-items: center;
@@ -28,7 +20,7 @@
   outline: 2px solid var(--ring);
   outline-offset: 4px;
 }
-.projects-intro { padding-block: clamp(56px, 9vw, 112px) clamp(40px, 6vw, 72px); }
+.projects-intro { padding-block: 12px clamp(32px, 5vw, 56px); }
 .projects-list { display: grid; gap: clamp(32px, 5vw, 64px); }
 .project-showcase {
   --project-logo-size: clamp(72px, 8vw, 112px);
@@ -58,6 +50,10 @@
   background: var(--card);
   object-fit: contain;
   box-shadow: 0 1px 4px rgb(24 24 27 / .08);
+}
+.project-showcase__name {
+  align-self: center;
+  margin-top: calc(var(--project-logo-size) / 2);
 }
 .project-showcase__cover {
   display: grid;
@@ -105,7 +101,6 @@
 .project-media:active { transform: scale(.98); }
 .project-media__caption { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 2px 0; font-size: 12px; color: var(--muted-foreground); }
 .project-media__caption > span { overflow-wrap: anywhere; }
-.projects-footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--border); }
 
 .project-lightbox__backdrop { position: fixed; inset: 0; z-index: 80; background: rgb(20 20 24 / .72); backdrop-filter: blur(10px); }
 .project-lightbox {
@@ -146,7 +141,6 @@
   .project-lightbox__header { padding: 16px; }
   .project-lightbox__stage { padding: 12px; }
   .project-lightbox__footer { padding: 12px 16px; }
-  .projects-footer { flex-wrap: wrap; }
 }
 @media (prefers-reduced-motion: reduce) {
   .projects-shell *, .project-lightbox *, .project-lightbox__backdrop { animation: none !important; transition: none !important; }
