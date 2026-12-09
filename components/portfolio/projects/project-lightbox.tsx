@@ -67,7 +67,7 @@ export function ProjectLightbox() {
             <header className="project-lightbox__header">
               <div className="min-w-0">
                 <Dialog.Title className="truncate font-display text-lg font-semibold">{project.name}</Dialog.Title>
-                <Dialog.Description className="mt-1 truncate text-xs text-muted-foreground">{image.alt}</Dialog.Description>
+                <Dialog.Description className="sr-only">{image.alt}</Dialog.Description>
               </div>
               <Dialog.Close render={<Button ref={closeRef} variant="outline" size="sm" />}><X aria-hidden="true" />Close</Dialog.Close>
             </header>

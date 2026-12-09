@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import { Expand } from 'lucide-react'
 import { DeviceFrame } from './device-frame'
 import { projectMediaHref, type PortfolioProject } from '@/lib/projects-data'
 
@@ -14,7 +13,6 @@ export function ProjectGallery({ project }: { project: PortfolioProject }) {
           className={`project-media project-media--${image.device}`}
           aria-label={`${image.alt} — enlarge image`}>
           <DeviceFrame image={image} />
-          <div className="project-media__caption"><span>{image.alt}</span><Expand className="size-3.5 shrink-0" aria-hidden="true" /></div>
         </Link>
       ))}
     </div>
