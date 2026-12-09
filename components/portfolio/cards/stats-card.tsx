@@ -5,7 +5,10 @@ const STAT_STAGGER_MS = 100
 
 export function StatsCard() {
   return (
-    <div className="flex flex-1 flex-col justify-between gap-4">
+    <div
+      className="absolute inset-0 flex flex-col justify-between gap-4 bg-cover bg-center p-[var(--mb-pad)]"
+      style={{ backgroundImage: "url('/gradient-gold.jpeg')" }}
+    >
       <CardLabel>Track record</CardLabel>
       <dl className="grid grid-cols-2 [&>div]:border-border [&>div:nth-child(even)]:border-l [&>div:nth-child(n+3)]:border-t">
         {stats.map(({ label, value, icon: Icon }, index) => (
