@@ -117,11 +117,4 @@ export const interests: { label: string; icon: LucideIcon; iconClassName: string
   { label: 'Designing', icon: PenTool, iconClassName: 'text-interest-design' },
 ]
 
-export const projects: { name: string; logo: string }[] = [
-  { name: 'Nyatwork', logo: '/logos/nyatwork-logo.png' },
-  { name: 'Cineger', logo: '/logos/cineger-logo.png' },
-  { name: 'Effictiv', logo: '/logos/effictiv-logo.png' },
-  { name: 'Hubwyn', logo: '/logos/hubwyn-logo.png' },
-  { name: 'Khurs', logo: '/logos/khurs-logo.png' },
-  { name: 'UFE Training', logo: '/logos/ufe-logo.png' },
-]
+export { projects } from './projects-data'

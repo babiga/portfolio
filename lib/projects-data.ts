@@ -1,0 +1,44 @@
+export type ProjectDevice = 'desktop' | 'mobile'
+
+export type ProjectImage = {
+  id: string
+  src: string
+  alt: string
+  device: ProjectDevice
+  width: number
+  height: number
+}
+
+export type ProjectCover = Omit<ProjectImage, 'src'> & { src: string | null }
+
+export type PortfolioProject = {
+  slug: string
+  name: string
+  logo: string
+  cover: ProjectCover
+  media: ProjectImage[]
+}
+
+// Add the original image URL and dimensions here when a cover is ready.
+// Media uses the same fields, with a unique id and a non-empty src:
+// { id: 'home', src: '/projects/example/home.webp', alt: 'Нүүр дэлгэц',
+//   device: 'desktop', width: 1440, height: 900 }
+// Use device: 'mobile' for phone screenshots (for example, 390 × 844).
+const emptyCover = (name: string): ProjectCover => ({
+  id: 'cover', src: null, alt: `${name} — нүүр зураг`,
+  device: 'desktop', width: 1440, height: 900,
+})
+
+export const projects: PortfolioProject[] = [
+  { slug: 'nyatwork', name: 'Nyatwork', logo: '/logos/nyatwork-logo.png', cover: emptyCover('Nyatwork'), media: [] },
+  { slug: 'cineger', name: 'Cineger', logo: '/logos/cineger-logo.png', cover: emptyCover('Cineger'), media: [] },
+  { slug: 'effictiv', name: 'Effictiv', logo: '/logos/effictiv-logo.png', cover: emptyCover('Effictiv'), media: [] },
+  { slug: 'hubwyn', name: 'Hubwyn', logo: '/logos/hubwyn-logo.png', cover: emptyCover('Hubwyn'), media: [] },
+  { slug: 'khurs', name: 'Khurs', logo: '/logos/khurs-logo.png', cover: emptyCover('Khurs'), media: [] },
+  { slug: 'ufe-training', name: 'UFE Training', logo: '/logos/ufe-logo.png', cover: emptyCover('UFE Training'), media: [] },
+]
+
+export function projectMediaHref(slug: string, mediaId: string) {
+  const params = new URLSearchParams({ project: slug, media: mediaId })
+  return `/projects?${params.toString()}#${slug}`
+}

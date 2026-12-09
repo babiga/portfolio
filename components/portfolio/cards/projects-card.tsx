@@ -1,21 +1,9 @@
-import type { CSSProperties } from 'react'
 import { CardLabel } from '@/components/portfolio/card-label'
-import { projects } from '@/lib/portfolio-data'
+import { projects } from '@/lib/projects-data'
 
 const MIN_TRACK_ITEMS = 8
 
 type Project = (typeof projects)[number]
-
-const logoMask = (src: string): CSSProperties => ({
-  maskImage: `url(${src})`,
-  WebkitMaskImage: `url(${src})`,
-  maskSize: 'contain',
-  WebkitMaskSize: 'contain',
-  maskRepeat: 'no-repeat',
-  WebkitMaskRepeat: 'no-repeat',
-  maskPosition: 'center',
-  WebkitMaskPosition: 'center',
-})
 
 function ProjectList({ items, duplicate = false }: { items: Project[]; duplicate?: boolean }) {
   return (
@@ -26,22 +14,18 @@ function ProjectList({ items, duplicate = false }: { items: Project[]; duplicate
     >
       {items.map((project, index) => (
         <li key={`${project.name}-${index}`} className="shrink-0">
-          <a
-            href={project.href} // Swap for your link property or remove if not a link
-            tabIndex={duplicate ? -1 : undefined}
-            className="group/item flex flex-col items-center gap-2 focus-visible:outline-none"
-          >
-            <div className="grid size-16 place-items-center overflow-hidden rounded-2xl border border-border bg-card transition-[border-color] duration-300 ease-out group-hover/item:border-foreground/30 group-focus-visible/item:border-foreground/30">
+          <div className="flex flex-col items-center gap-2">
+            <div className="grid size-16 place-items-center overflow-hidden rounded-2xl border border-border bg-card">
               <img
-                alt={project.name}
+                alt=""
                 className="h-full w-full object-cover"
                 src={project.logo}
               />
             </div>
-            <span className="text-xs text-muted-foreground underline-offset-4 group-hover/item:underline group-focus-visible/item:underline">
+            <span className="text-xs text-muted-foreground">
               {project.name}
             </span>
-          </a>
+          </div>
         </li>
       ))}
     </ul>
@@ -54,10 +38,13 @@ export function ProjectsCard() {
   const loop = Array.from({ length: copies }, () => projects).flat()
 
   return (
-    <div className="group flex flex-1 flex-col justify-between gap-4">
-      <CardLabel>Projects</CardLabel>
-      <div className="overflow-hidden motion-reduce:overflow-x-auto [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
-        <div className="flex w-max motion-safe:animate-marquee group-hover:[animation-play-state:paused]">
+    <div className="flex flex-1 flex-col justify-between gap-4">
+      <div className="flex items-center justify-between gap-3">
+        <CardLabel>Projects</CardLabel>
+        <span className="text-xs text-muted-foreground">view all &gt;</span>
+      </div>
+      <div className="overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
+        <div className="flex w-max motion-safe:animate-marquee">
           <ProjectList items={loop} />
           <ProjectList items={loop} duplicate />
         </div>

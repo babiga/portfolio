@@ -13,7 +13,7 @@ import { profile } from '@/lib/portfolio-data'
 export function HomeBento() {
   const items: MagicBentoItem[] = [
     { id: 'about', colSpan: 2, rowSpan: 2, image: profile.photoUrl, content: <AboutCard /> },
-    { id: 'projects', colSpan: 2, content: <ProjectsCard /> },
+    { id: 'projects', colSpan: 2, href: '/projects', content: <ProjectsCard /> },
     { id: 'stats', colSpan: 2, content: <StatsCard /> },
     { id: 'skills', colSpan: 2, rowSpan: 3, content: <SkillsCard /> },
     { id: 'interests', colSpan: 2, content: <InterestsCard /> },
