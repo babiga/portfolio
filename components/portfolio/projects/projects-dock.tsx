@@ -1,7 +1,8 @@
 'use client'
 
 import { useCallback, useEffect, useRef, useSyncExternalStore } from 'react'
-import { useSearchParams } from 'next/navigation'
+import { useRouter, useSearchParams } from 'next/navigation'
+import { House } from 'lucide-react'
 import Dock from '@/components/ui/dock'
 import { projects } from '@/lib/projects-data'
 
@@ -60,6 +61,7 @@ function mediaViewerOpen() {
 }
 
 export function ProjectsDock() {
+  const router = useRouter()
   const activeHash = useSyncExternalStore(subscribeLocation, readProjectHash, () => '')
   const compact = useSyncExternalStore(subscribeCompact, () => window.matchMedia(COMPACT_QUERY).matches, () => false)
   const params = useSearchParams()
@@ -206,12 +208,19 @@ export function ProjectsDock() {
         gap={compact ? 4 : 10}
         accentColor="#b28b00"
         showBadges={false}
-        items={projects.map((project) => ({
-          label: project.name,
-          icon: <img className="projects-dock__logo" src={project.logo} alt="" width={48} height={48} draggable={false} />,
-          active: activeSlug === project.slug,
-          onClick: () => navigate(project.slug),
-        }))}
+        items={[
+          ...projects.map((project) => ({
+            label: project.name,
+            icon: <img className="projects-dock__logo" src={project.logo} alt="" width={48} height={48} draggable={false} />,
+            active: activeSlug === project.slug,
+            onClick: () => navigate(project.slug),
+          })),
+          {
+            label: 'Back home',
+            icon: <House className="size-6" aria-hidden="true" />,
+            onClick: () => router.push('/'),
+          },
+        ]}
       />
     </nav>
   )
