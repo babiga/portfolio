@@ -20,6 +20,7 @@ export function ProjectLightbox() {
   const openedFromPage = useRef(false)
   const returnFocusId = useRef<string | null>(project && image ? `media-${project.slug}-${image.id}` : null)
   const closeRef = useRef<HTMLButtonElement>(null)
+  const swipeStart = useRef<{ pointerId: number; x: number; y: number; imageId: string } | null>(null)
 
   useEffect(() => {
     if (open && !previousOpen.current) openedFromPage.current = true
@@ -72,7 +73,26 @@ export function ProjectLightbox() {
             </header>
             <div className="project-lightbox__stage">
               <Button className="project-lightbox__nav" variant="outline" size="icon" disabled={index === 0} onClick={() => navigate(-1)} aria-label="Previous image"><ChevronLeft className="size-5" aria-hidden="true" /></Button>
-              <div className="project-lightbox__image">
+              <div className="project-lightbox__image"
+                onPointerDown={(event) => {
+                  if (!event.isPrimary) {
+                    swipeStart.current = null
+                    return
+                  }
+                  if (event.button !== 0) return
+                  swipeStart.current = { pointerId: event.pointerId, x: event.clientX, y: event.clientY, imageId: `${project.slug}/${image.id}` }
+                  event.currentTarget.setPointerCapture(event.pointerId)
+                }}
+                onPointerUp={(event) => {
+                  const start = swipeStart.current
+                  swipeStart.current = null
+                  if (!start || start.pointerId !== event.pointerId || start.imageId !== `${project.slug}/${image.id}`) return
+                  const dx = event.clientX - start.x
+                  const dy = event.clientY - start.y
+                  if (Math.abs(dx) >= 48 && Math.abs(dx) > Math.abs(dy) * 1.25) navigate(dx < 0 ? 1 : -1)
+                }}
+                onPointerCancel={() => { swipeStart.current = null }}
+                onLostPointerCapture={() => { swipeStart.current = null }}>
                 <DeviceFrame key={`${project.slug}-${image.id}`} image={image} expanded />
               </div>
               <Button className="project-lightbox__nav" variant="outline" size="icon" disabled={index === project.media.length - 1} onClick={() => navigate(1)} aria-label="Next image"><ChevronRight className="size-5" aria-hidden="true" /></Button>
