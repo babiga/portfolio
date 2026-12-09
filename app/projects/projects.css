@@ -1,8 +1,7 @@
 .projects-shell {
   --showcase-radius: 28px;
   --showcase-inset: clamp(16px, 2.6vw, 40px);
-  width: 100%;
-  padding: 28px clamp(16px, 6vw, 112px) 32px;
+  padding-block: 28px 32px;
 }
 
 .projects-nav, .projects-footer {
@@ -42,6 +41,10 @@
   box-shadow: 0 24px 48px -30px rgb(24 24 27 / .15), 0 8px 18px -14px rgb(24 24 27 / .1);
 }
 .project-showcase__header {
+  display: grid;
+  grid-template-columns: var(--project-logo-size) minmax(0, 1fr);
+  align-items: end;
+  column-gap: clamp(12px, 2vw, 20px);
   position: relative;
   margin-top: calc(var(--project-logo-size) / -2);
   padding: 0 var(--showcase-inset) 24px;
@@ -128,6 +131,9 @@
 .project-lightbox button:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
 .project-lightbox button:active:not(:disabled) { transform: scale(.98); }
 
+@media (min-width: 1024px) {
+  .project-showcase { --project-logo-size: 128px; }
+}
 @media (max-width: 639px) {
   .projects-shell { padding-top: 16px; --showcase-radius: 24px; }
   .project-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; }

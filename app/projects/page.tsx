@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 
 export default function ProjectsPage() {
   return (
-    <main className="projects-shell" lang="en">
+    <main className="projects-shell mx-auto w-full max-w-3xl px-4 sm:px-6" lang="en">
       <nav className="projects-nav" aria-label="Page navigation">
         <Link href="/" className="projects-home-link"><ArrowLeft className="size-4" aria-hidden="true" />Back home</Link>
         <span className="text-xs tracking-wide text-muted-foreground">babiga / portfolio</span>
