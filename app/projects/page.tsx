@@ -6,6 +6,7 @@ import { projects } from '@/lib/projects-data'
 import { ProjectShowcase } from '@/components/portfolio/projects/project-showcase'
 import { ProjectLightbox } from '@/components/portfolio/projects/project-lightbox'
 import CustomBento from '@/components/custom-bento/custom-bento'
+import { ProjectsDock } from '@/components/portfolio/projects/projects-dock'
 import './projects.css'
 
 export const metadata: Metadata = {
@@ -39,7 +40,10 @@ export default function ProjectsPage() {
           content: <ProjectShowcase project={project} index={index} />,
         }))}
       />
-      <Suspense fallback={null}><ProjectLightbox /></Suspense>
+      <Suspense fallback={null}>
+        <ProjectLightbox />
+        <ProjectsDock />
+      </Suspense>
     </main>
   )
 }
