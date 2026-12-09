@@ -38,7 +38,7 @@ export function LocationMap() {
     <div
       role="region"
       aria-label="Улаанбаатарын газрын зураг. Сүхбаатарын талбайг улаан хатгуураар тэмдэглэв."
-      className="relative min-h-0 flex-1 overflow-hidden rounded-[8px] bg-muted/60"
+      className="absolute inset-0 bg-muted/60 [&_.maplibregl-ctrl-bottom-right]:top-12 [&_.maplibregl-ctrl-bottom-right]:bottom-auto"
     >
       <MapBoundary>
         <Map
