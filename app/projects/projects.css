@@ -21,16 +21,10 @@
   outline-offset: 4px;
 }
 .projects-intro { padding-block: 12px clamp(32px, 5vw, 56px); }
-.projects-list { display: grid; gap: clamp(32px, 5vw, 64px); }
 .project-showcase {
   --project-logo-size: clamp(72px, 8vw, 112px);
   scroll-margin-top: 24px;
   min-width: 0;
-  overflow: hidden;
-  border: 1px solid var(--border);
-  border-radius: var(--showcase-radius);
-  background: linear-gradient(180deg, #fff, #fafafb);
-  box-shadow: 0 24px 48px -30px rgb(24 24 27 / .15), 0 8px 18px -14px rgb(24 24 27 / .1);
 }
 .project-showcase__header {
   display: grid;

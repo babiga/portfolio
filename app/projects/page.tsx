@@ -5,6 +5,7 @@ import { ChevronLeft } from 'lucide-react'
 import { projects } from '@/lib/projects-data'
 import { ProjectShowcase } from '@/components/portfolio/projects/project-showcase'
 import { ProjectLightbox } from '@/components/portfolio/projects/project-lightbox'
+import CustomBento from '@/components/custom-bento/custom-bento'
 import './projects.css'
 
 export const metadata: Metadata = {
@@ -19,9 +20,17 @@ export default function ProjectsPage() {
         <Link href="/" className="projects-home-link mb-4"><ChevronLeft className="size-4" aria-hidden="true" />Back home</Link>
         <h1 className="font-display text-5xl font-semibold tracking-tight sm:text-7xl">Projects</h1>
       </header>
-      <div className="projects-list">
-        {projects.map((project, index) => <ProjectShowcase key={project.slug} project={project} index={index} />)}
-      </div>
+      <CustomBento
+        className="projects-list"
+        columns={1}
+        rowHeight={0}
+        items={projects.map((project, index) => ({
+          id: project.slug,
+          colSpan: 1,
+          rowSpan: 1,
+          content: <ProjectShowcase project={project} index={index} />,
+        }))}
+      />
       <Suspense fallback={null}><ProjectLightbox /></Suspense>
     </main>
   )
