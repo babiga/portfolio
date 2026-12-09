@@ -9,7 +9,7 @@ export function ContactCard() {
   return (
     <div
       className="absolute inset-0 flex flex-col justify-between gap-4 bg-cover bg-center p-[var(--mb-pad)]"
-      style={{ backgroundImage: "url('/gradient-moonstone.jpeg')" }}
+      style={{ backgroundImage: "url('/gradient-cloud.jpeg')" }}
     >
       <CardLabel>Contact</CardLabel>
       <ul className="flex flex-col gap-2.5">
