@@ -86,20 +86,10 @@
   background: radial-gradient(ellipse at 50% 40%, #fff 0, #f5f5f7 70%);
 }
 
-.project-gallery {
-  display: flex;
-  flex-wrap: nowrap;
-  gap: 20px;
-  min-width: 0;
-  overflow-x: auto;
-  overscroll-behavior-x: contain;
-  scroll-snap-type: x proximity;
-  scroll-padding-inline: var(--showcase-inset);
-  border-top: 1px solid var(--border);
-  padding: var(--showcase-inset);
-}
-.project-media { display: flex; flex: 0 0 clamp(140px, 28%, 180px); flex-direction: column; min-width: 0; border-radius: var(--radius-xl); scroll-snap-align: start; }
-.project-media--desktop { flex-basis: clamp(260px, 65%, 400px); }
+.project-gallery { min-width: 0; overflow: hidden; border-top: 1px solid var(--border); padding: var(--showcase-inset); }
+.project-gallery > [aria-roledescription="carousel"] { margin-inline: auto; }
+.project-media { display: grid; grid-template-rows: minmax(0, 1fr) auto; width: 100%; height: 100%; min-width: 0; border-radius: var(--radius-xl); }
+.project-media__visual { display: flex; align-items: center; justify-content: center; min-width: 0; min-height: 0; container-type: size; }
 .project-media:active { transform: scale(.98); }
 .project-media__caption { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 2px 0; font-size: 12px; color: var(--muted-foreground); transition: color 150ms cubic-bezier(.22, 1, .36, 1); }
 .project-media:hover .project-media__caption { color: var(--foreground); }
@@ -130,7 +120,10 @@
   min-height: 0;
   padding: 12px 24px;
 }
-.project-lightbox__image { display: flex; align-items: center; justify-content: center; height: 100%; min-width: 0; min-height: 0; container-type: size; touch-action: pan-y pinch-zoom; }
+.project-lightbox__image { display: flex; align-items: center; justify-content: center; height: 100%; min-width: 0; min-height: 0; overflow: hidden; }
+.project-lightbox__carousel { height: 100%; min-height: 0; }
+.project-lightbox__carousel > [data-carousel-stage] { flex: 1; min-height: 0; }
+.project-lightbox__slide { display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; container-type: size; }
 .project-image--expanded { flex-shrink: 0; width: min(100%, calc(100cqh * var(--image-scale))); }
 .project-lightbox .project-lightbox__nav { width: 44px; height: 44px; border-radius: 50%; }
 .project-lightbox__footer { display: flex; flex-shrink: 0; align-items: center; justify-content: center; padding: 16px 24px; }
@@ -143,7 +136,6 @@
 }
 @media (max-width: 639px) {
   .projects-shell { padding-top: 16px; --showcase-radius: 24px; }
-  .project-gallery { gap: 12px; }
   .project-lightbox { inset: 8px; border-radius: 20px; }
   .project-lightbox__header { padding: 16px; }
   .project-lightbox__stage { gap: 4px; padding: 12px 8px; }
