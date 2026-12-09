@@ -16,7 +16,7 @@ import {
 } from 'lucide-react'
 
 export const profile = {
-  name: 'Baterdene Ochirbal',
+  name: 'Babiga Baterdene',
   handle: 'babiga',
   role: 'Full-stack product engineer',
   location: 'Ulaanbaatar, Mongolia',

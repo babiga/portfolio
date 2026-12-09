@@ -30,7 +30,23 @@ const emptyCover = (name: string): ProjectCover => ({
 })
 
 export const projects: PortfolioProject[] = [
-  { slug: 'nyatwork', name: 'Nyatwork', logo: '/logos/nyatwork-logo.png', cover: emptyCover('Nyatwork'), media: [] },
+  { slug: 'nyatwork', name: 'Nyatwork', logo: '/logos/nyatwork-logo.png', cover: {
+  id: 'cover', src: "/projects/nyatwork/cover.png", alt: `Nyatwork — cover image`,
+  device: 'desktop', width: 2000, height: 1000,
+}, media: [
+  {
+  id: '1', src: "/projects/nyatwork/1.png", alt: `Nyatwork — media 1`,
+  device: 'mobile', width: 432, height: 768,
+},
+  {
+  id: '2', src: "/projects/nyatwork/2.png", alt: `Nyatwork — media 2`,
+  device: 'mobile', width: 432, height: 768,
+},
+  {
+  id: '3', src: "/projects/nyatwork/3.png", alt: `Nyatwork — media 3`,
+  device: 'mobile', width: 432, height: 768,
+},
+] },
   { slug: 'cineger', name: 'Cineger', logo: '/logos/cineger-logo.png', cover: emptyCover('Cineger'), media: [] },
   { slug: 'effictiv', name: 'Effictiv', logo: '/logos/effictiv-logo.png', cover: emptyCover('Effictiv'), media: [] },
   { slug: 'hubwyn', name: 'Hubwyn', logo: '/logos/hubwyn-logo.png', cover: emptyCover('Hubwyn'), media: [] },
