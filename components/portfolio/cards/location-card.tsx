@@ -6,7 +6,7 @@ export function LocationCard() {
   return (
     <div id="location" className="absolute inset-0 isolate flex scroll-mt-6 flex-col justify-between p-[var(--mb-pad)]">
       <LocationMap />
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-[1] bg-[linear-gradient(to_top_left,#fff_20%,transparent_65%)]" />
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-[1] bg-[linear-gradient(to_bottom,transparent_35%,#fff_80%)]" />
       <div className="pointer-events-none relative z-[2] w-fit">
         <CardLabel>Based in</CardLabel>
       </div>
