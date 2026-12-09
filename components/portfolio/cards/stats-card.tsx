@@ -7,7 +7,7 @@ export function StatsCard() {
   return (
     <div
       className="absolute inset-0 flex flex-col justify-between gap-4 bg-cover bg-center p-[var(--mb-pad)]"
-      style={{ backgroundImage: "url('/gradient-gold.jpeg')" }}
+      style={{ backgroundImage: "url('/gradient_gold.jpeg')" }}
     >
       <CardLabel>Track record</CardLabel>
       <dl className="grid grid-cols-2 [&>div]:border-border [&>div:nth-child(even)]:border-l [&>div:nth-child(n+3)]:border-t">

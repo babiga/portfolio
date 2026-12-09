@@ -30,7 +30,7 @@ const emptyCover = (name: string): ProjectCover => ({
 })
 
 export const projects: PortfolioProject[] = [
-  { slug: 'nyatwork', name: 'Nyatwork', logo: '/logos/nyatwork-logo.png', cover: {
+  { slug: 'nyatwork', name: 'Nyatwork - n3t', logo: '/logos/nyatwork-logo.png', cover: {
   id: 'cover', src: "/projects/nyatwork/cover.png", alt: `Nyatwork — cover image`,
   device: 'desktop', width: 2000, height: 1000,
 }, media: [
