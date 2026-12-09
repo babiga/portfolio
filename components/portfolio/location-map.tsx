@@ -43,7 +43,7 @@ export function LocationMap() {
       <MapBoundary>
         <Map
           center={SUKHBAATAR_SQUARE}
-          zoom={10}
+          zoom={11}
           theme="light"
           styles={MAP_STYLES}
           interactive
