@@ -310,8 +310,11 @@ const BORDER_STYLE: CSSProperties = {
 const STYLE = `
 .magic-bento{--mb-spring:cubic-bezier(0.34, 1.4, 0.64, 1)}
 @supports (transition-timing-function: linear(0,1)){.magic-bento{--mb-spring: linear( 0,0.0603,0.2033,0.3821,0.5633,0.7258,0.8584,0.9574,1.0242,1.0634,1.0809,1.0828,1.0747,1.0613,1.046,1.0313,1.0186,1.0085,1.0012,0.9965,0.994,0.9931,0.9933,0.9941,0.9953,0.9966,0.9978,0.9988,1 )}}
-.magic-bento[data-intro] .magic-bento__cell{opacity: 0;transform: translate3d(0,16px,0) scale(0.97)}
-.magic-bento[data-intro] .magic-bento__cell[data-state='in']{opacity: 1;transform: none;transition: opacity 420ms cubic-bezier(0.22,1,0.36,1) var(--mb-delay),transform 760ms var(--mb-spring) var(--mb-delay)}
+/* Keep portfolio content visible before hydration and in short preview frames. */
+@media (prefers-reduced-motion: no-preference){
+.magic-bento[data-intro] .magic-bento__cell[data-state='in']{animation: magic-bento-enter 760ms var(--mb-spring) var(--mb-delay) backwards}
+}
+@keyframes magic-bento-enter{from{transform: translate3d(0,16px,0) scale(0.97)}to{transform: none}}
 @container (max-height: 78px){.magic-bento__setting ~ .magic-bento__setting{display: none}}
 @container (max-height: 60px){.magic-bento__hub{display: none}}
 @container (max-height: 38px){.magic-bento__shield,.magic-bento__chart,.magic-bento__bars{visibility: hidden}}
@@ -1213,7 +1216,7 @@ const MagicBento = ({
           observer.disconnect();
           enter();
         },
-        { threshold: 0.15 }
+        { threshold: 0 }
       );
       gate.observe(root);
     } else {
