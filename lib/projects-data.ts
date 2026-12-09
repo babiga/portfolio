@@ -34,7 +34,7 @@ const emptyCover = (name: string): ProjectCover => ({
 })
 
 export const projects: PortfolioProject[] = [
-  { slug: 'nyatwork', name: 'Nyatwork - n3t', description: '', url: '', logo: '/logos/nyatwork-logo.png', cover: {
+  { slug: 'nyatwork', name: 'Nyatwork - n3t', description: 'An anonymous social networking app', url: 'https://nyatwork.vercel.app', logo: '/logos/nyatwork-logo.png', cover: {
   id: 'cover', src: "/projects/nyatwork/cover.png", alt: `Nyatwork — cover image`,
   device: 'desktop', width: 2000, height: 1000,
 }, media: [
@@ -50,8 +50,20 @@ export const projects: PortfolioProject[] = [
   id: '3', src: "/projects/nyatwork/3.png", alt: `Nyatwork — media 3`,
   device: 'mobile', width: 432, height: 768,
 },
+  {
+  id: '4', src: "/projects/nyatwork/4.png", alt: `Nyatwork — media 4`,
+  device: 'mobile', width: 432, height: 768,
+},
+  {
+  id: '5', src: "/projects/nyatwork/5.png", alt: `Nyatwork — media 5`,
+  device: 'mobile', width: 432, height: 768,
+},
+  {
+  id: '6', src: "/projects/nyatwork/6.png", alt: `Nyatwork — media 6`,
+  device: 'mobile', width: 432, height: 768,
+},
 ] },
-  { slug: 'cineger', name: 'Cineger', description: '', url: '', logo: '/logos/cineger-logo.png', cover: emptyCover('Cineger'), media: [] },
+  { slug: 'cineger', name: 'Cineger', description: 'Indie & art Mongolian cinema stream', url: 'https://www.cineger.art', logo: '/logos/cineger-logo.png', cover: emptyCover('Cineger'), media: [] },
   { slug: 'effictiv', name: 'Effictiv', description: '', url: '', logo: '/logos/effictiv-logo.png', cover: emptyCover('Effictiv'), media: [] },
   { slug: 'hubwyn', name: 'Hubwyn', description: '', url: '', logo: '/logos/hubwyn-logo.png', cover: emptyCover('Hubwyn'), media: [] },
   { slug: 'khurs', name: 'Khurs', description: '', url: '', logo: '/logos/khurs-logo.png', cover: emptyCover('Khurs'), media: [] },
