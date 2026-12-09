@@ -13,7 +13,7 @@ export function ProjectGallery({ project }: { project: PortfolioProject }) {
           href={projectMediaHref(project.slug, image.id)} scroll={false}
           className={`project-media project-media--${image.device}`}
           aria-label={`${image.alt} — enlarge image`}>
-          <div className="project-media__stage"><DeviceFrame image={image} /></div>
+          <DeviceFrame image={image} />
           <div className="project-media__caption"><span>{image.alt}</span><Expand className="size-3.5 shrink-0" aria-hidden="true" /></div>
         </Link>
       ))}

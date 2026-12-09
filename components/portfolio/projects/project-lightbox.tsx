@@ -70,11 +70,15 @@ export function ProjectLightbox() {
               </div>
               <Dialog.Close render={<Button ref={closeRef} variant="outline" size="sm" />}><X aria-hidden="true" />Close</Dialog.Close>
             </header>
-            <div className="project-lightbox__stage"><DeviceFrame key={`${project.slug}-${image.id}`} image={image} expanded /></div>
+            <div className="project-lightbox__stage">
+              <Button className="project-lightbox__nav" variant="outline" size="icon" disabled={index === 0} onClick={() => navigate(-1)} aria-label="Previous image"><ChevronLeft className="size-5" aria-hidden="true" /></Button>
+              <div className="project-lightbox__image">
+                <DeviceFrame key={`${project.slug}-${image.id}`} image={image} expanded />
+              </div>
+              <Button className="project-lightbox__nav" variant="outline" size="icon" disabled={index === project.media.length - 1} onClick={() => navigate(1)} aria-label="Next image"><ChevronRight className="size-5" aria-hidden="true" /></Button>
+            </div>
             <footer className="project-lightbox__footer">
-              <Button variant="ghost" size="sm" disabled={index === 0} onClick={() => navigate(-1)} aria-label="Previous image"><ChevronLeft aria-hidden="true" /><span className="hidden sm:inline">Previous</span></Button>
               <span className="text-xs tabular-nums text-muted-foreground" aria-live="polite" aria-atomic="true">{index + 1} / {project.media.length}</span>
-              <Button variant="ghost" size="sm" disabled={index === project.media.length - 1} onClick={() => navigate(1)} aria-label="Next image"><span className="hidden sm:inline">Next</span><ChevronRight aria-hidden="true" /></Button>
             </footer>
           </>}
         </Dialog.Popup>
