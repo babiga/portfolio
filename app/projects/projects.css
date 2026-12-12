@@ -1,7 +1,7 @@
 .projects-shell {
   --showcase-radius: 28px;
   --showcase-inset: clamp(16px, 2.6vw, 40px);
-  padding-block: 28px max(calc(128px + env(safe-area-inset-bottom, 0px)), calc(100svh - var(--last-project-height, 100svh) - 24px));
+  padding-block: 28px calc(80px + env(safe-area-inset-bottom, 0px));
 }
 
 .projects-home-link {

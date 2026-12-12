@@ -157,14 +157,8 @@ export function ProjectsDock() {
       if (['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' '].includes(event.key)) interrupt()
     }
 
-    const shell = document.querySelector<HTMLElement>('.projects-shell')
-    const measureEndSpace = () => {
-      const last = sections[sections.length - 1]?.element
-      if (last) shell?.style.setProperty('--last-project-height', `${last.getBoundingClientRect().height}px`)
-      schedule()
-    }
     const observer = new IntersectionObserver(schedule, { rootMargin: '-20% 0px -60% 0px', threshold: 0 })
-    const resize = new ResizeObserver(measureEndSpace)
+    const resize = new ResizeObserver(schedule)
     sections.forEach(({ element }) => { observer.observe(element); resize.observe(element) })
     window.addEventListener('scroll', schedule, { passive: true })
     window.addEventListener('resize', schedule)
@@ -173,8 +167,6 @@ export function ProjectsDock() {
     window.addEventListener('wheel', interrupt, { passive: true })
     window.addEventListener('touchstart', interrupt, { passive: true })
     window.addEventListener('keydown', onKeyDown)
-    // Let even the last short card reach the same scroll position as other cards.
-    measureEndSpace()
     restoreHash()
 
     return () => {
@@ -190,7 +182,6 @@ export function ProjectsDock() {
       window.removeEventListener('wheel', interrupt)
       window.removeEventListener('touchstart', interrupt)
       window.removeEventListener('keydown', onKeyDown)
-      shell?.style.removeProperty('--last-project-height')
       scheduleRef.current = null
     }
   }, [beginNavigation])
