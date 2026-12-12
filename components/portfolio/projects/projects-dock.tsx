@@ -202,22 +202,22 @@ export function ProjectsDock() {
         className="projects-dock__panel"
         position="bottom"
         theme="light"
-        baseItemSize={compact ? 44 : 48}
-        magnification={compact ? 44 : 68}
-        panelHeight={compact ? 56 : 66}
-        gap={compact ? 4 : 10}
+        baseItemSize={compact ? 32 : 36}
+        magnification={compact ? 32 : 50}
+        panelHeight={compact ? 44 : 50}
+        gap={compact ? 4 : 6}
         accentColor="#b28b00"
         showBadges={false}
         items={[
           ...projects.map((project) => ({
             label: project.name,
-            icon: <img className="projects-dock__logo" src={project.logo} alt="" width={48} height={48} draggable={false} />,
+            icon: <img className="projects-dock__logo" src={project.logo} alt="" width={36} height={36} draggable={false} />,
             active: activeSlug === project.slug,
             onClick: () => navigate(project.slug),
           })),
           {
             label: 'Back home',
-            icon: <House className="size-6" aria-hidden="true" />,
+            icon: <House className="size-5" aria-hidden="true" />,
             onClick: () => router.push('/'),
           },
         ]}
