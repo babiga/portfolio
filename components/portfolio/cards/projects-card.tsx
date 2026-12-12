@@ -15,17 +15,12 @@ function ProjectList({ items, duplicate = false }: { items: Project[]; duplicate
     >
       {items.map((project, index) => (
         <li key={`${project.name}-${index}`} className="shrink-0">
-          <div className="flex flex-col items-center gap-2">
-            <div className="grid size-16 place-items-center overflow-hidden rounded-2xl border border-border bg-card">
-              <img
-                alt=""
-                className="h-full w-full object-cover"
-                src={project.logo}
-              />
-            </div>
-            <span className="text-xs text-muted-foreground">
-              {project.name}
-            </span>
+          <div className="grid size-14 place-items-center overflow-hidden rounded-xl border border-border bg-card">
+            <img
+              alt={duplicate || index >= projects.length ? '' : project.name}
+              className="h-full w-full object-cover"
+              src={project.logo}
+            />
           </div>
         </li>
       ))}
@@ -37,6 +32,7 @@ function ProjectList({ items, duplicate = false }: { items: Project[]; duplicate
 export function ProjectsCard() {
   const copies = Math.ceil(MIN_TRACK_ITEMS / projects.length)
   const loop = Array.from({ length: copies }, () => projects).flat()
+  const reversedLoop = [...loop].reverse()
 
   return (
     <div className="flex flex-1 flex-col justify-between gap-4">
@@ -47,10 +43,14 @@ export function ProjectsCard() {
           <ChevronRight className="size-3.5" aria-hidden="true" />
         </span>
       </div>
-      <div className="overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
+      <div className="space-y-3 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
         <div className="flex w-max motion-safe:animate-marquee">
           <ProjectList items={loop} />
           <ProjectList items={loop} duplicate />
+        </div>
+        <div className="flex w-max motion-safe:animate-marquee" style={{ animationDirection: 'reverse' }} aria-hidden="true">
+          <ProjectList items={reversedLoop} duplicate />
+          <ProjectList items={reversedLoop} duplicate />
         </div>
       </div>
     </div>
