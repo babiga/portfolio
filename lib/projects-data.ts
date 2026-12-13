@@ -94,6 +94,51 @@ export const projects: PortfolioProject[] = [
   device: 'desktop', width: 1440, height: 920,
 },
 ] },
+  { slug: 'qirincommerce', name: 'QirinCommerce', description: 'Multi-domain e-commerce & CRM platform', url: 'https://www.azibeauty.mn', logo: '/logos/shop-logo.png', cover: {
+  id: 'cover', src: "/projects/azibeauty/cover.jpg", alt: `Qirin — cover image`,
+  device: 'desktop', width: 1260, height: 630,
+}, media: [
+  {
+  id: '2', src: "/projects/azibeauty/2.jpg", alt: `Azibeauty — media 2`,
+  device: 'desktop', width: 1000, height: 1000,
+},
+  {
+  id: '3', src: "/projects/azibeauty/3.jpg", alt: `Azibeauty — media 3`,
+  device: 'desktop', width: 1000, height: 1000,
+},
+  {
+  id: '4', src: "/projects/azibeauty/4.jpg", alt: `Azibeauty — media 4`,
+  device: 'mobile', width: 387, height: 838,
+},
+  {
+  id: '5', src: "/projects/azibeauty/5.jpg", alt: `Azibeauty — media 5`,
+  device: 'mobile', width: 387, height: 838,
+},
+  {
+  id: '6', src: "/projects/azibeauty/6.jpg", alt: `Azibeauty — media 6`,
+  device: 'mobile', width: 387, height: 838,
+},
+  {
+  id: '7', src: "/projects/azibeauty/7.jpg", alt: `Azibeauty — media 7`,
+  device: 'mobile', width: 387, height: 838,
+},
+  {
+  id: '8', src: "/projects/azibeauty/8.jpg", alt: `Azibeauty — media 8`,
+  device: 'mobile', width: 387, height: 838,
+},
+  {
+  id: '9', src: "/projects/azibeauty/9.jpg", alt: `Azibeauty — media 9`,
+  device: 'desktop', width: 1440, height: 920,
+},
+  {
+  id: '10', src: "/projects/azibeauty/10.jpg", alt: `Azibeauty — media 10`,
+  device: 'desktop', width: 1440, height: 920,
+},
+  {
+  id: '11', src: "/projects/azibeauty/11.jpg", alt: `Azibeauty — media 11`,
+  device: 'desktop', width: 1440, height: 920,
+},
+] },
   { slug: 'hubwyn', name: 'Hubwyn', description: '', url: '', logo: '/logos/hubwyn-logo.png', cover: emptyCover('Hubwyn'), media: [] },
   { slug: 'khurs', name: 'Khurs', description: '', url: '', logo: '/logos/khurs-logo.png', cover: emptyCover('Khurs'), media: [] },
   { slug: 'ufe-training', name: 'UFE Training', description: '', url: '', logo: '/logos/ufe-logo.png', cover: emptyCover('UFE Training'), media: [] },
