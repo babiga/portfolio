@@ -72,11 +72,11 @@ export const projects: PortfolioProject[] = [
   device: 'mobile', width: 420, height: 908,
 },
   {
-  id: '1', src: "/projects/cineger/2.jpg", alt: `Cineger — media 2`,
+  id: '2', src: "/projects/cineger/2.jpg", alt: `Cineger — media 2`,
   device: 'desktop', width: 1440, height: 920,
 },
   {
-  id: '1', src: "/projects/cineger/3.jpg", alt: `Cineger — media 3`,
+  id: '3', src: "/projects/cineger/3.jpg", alt: `Cineger — media 3`,
   device: 'desktop', width: 1000, height: 1000,
 },
 ] },
