@@ -63,7 +63,23 @@ export const projects: PortfolioProject[] = [
   device: 'mobile', width: 432, height: 768,
 },
 ] },
-  { slug: 'cineger', name: 'Cineger', description: 'Indie & art Mongolian cinema stream', url: 'https://www.cineger.art', logo: '/logos/cineger-logo.png', cover: emptyCover('Cineger'), media: [] },
+  { slug: 'cineger', name: 'Cineger', description: 'Mongolian indie & art films streaming platform', url: 'https://www.cineger.art', logo: '/logos/cineger-logo.png', cover: {
+  id: 'cover', src: "/projects/cineger/cover.jpg", alt: `Nyatwork — cover image`,
+  device: 'desktop', width: 1920, height: 1080,
+}, media: [
+  {
+  id: '1', src: "/projects/cineger/1.jpg", alt: `Cineger — media 1`,
+  device: 'mobile', width: 420, height: 908,
+},
+  {
+  id: '1', src: "/projects/cineger/2.jpg", alt: `Cineger — media 2`,
+  device: 'desktop', width: 1440, height: 920,
+},
+  {
+  id: '1', src: "/projects/cineger/3.jpg", alt: `Cineger — media 3`,
+  device: 'desktop', width: 1000, height: 1000,
+},
+] },
   { slug: 'effictiv', name: 'Effictiv', description: '', url: '', logo: '/logos/effictiv-logo.png', cover: emptyCover('Effictiv'), media: [] },
   { slug: 'hubwyn', name: 'Hubwyn', description: '', url: '', logo: '/logos/hubwyn-logo.png', cover: emptyCover('Hubwyn'), media: [] },
   { slug: 'khurs', name: 'Khurs', description: '', url: '', logo: '/logos/khurs-logo.png', cover: emptyCover('Khurs'), media: [] },
