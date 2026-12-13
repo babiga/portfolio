@@ -63,6 +63,24 @@ export const projects: PortfolioProject[] = [
   device: 'mobile', width: 432, height: 768,
 },
 ] },
+{ slug: 'membro', name: 'Membro XP', description: 'Customer experience & membership card system', url: 'https://card.mogulic.com', logo: '/logos/membro-logo.png', cover: {
+  id: 'cover', src: "/projects/cineger/cover.jpg", alt: `Nyatwork — cover image`,
+  device: 'desktop', width: 1920, height: 1080,
+}, media: [
+  {
+  id: '1', src: "/projects/cineger/1.jpg", alt: `Cineger — media 1`,
+  device: 'mobile', width: 420, height: 908,
+},
+  {
+  id: '2', src: "/projects/cineger/3.jpg", alt: `Cineger — media 3`,
+  device: 'desktop', width: 1000, height: 1000,
+},
+  {
+  id: '3', src: "/projects/cineger/2.jpg", alt: `Cineger — media 2`,
+  device: 'desktop', width: 1440, height: 920,
+},
+
+] },
   { slug: 'cineger', name: 'Cineger', description: 'Mongolian indie & art films streaming platform', url: 'https://www.cineger.art', logo: '/logos/cineger-logo.png', cover: {
   id: 'cover', src: "/projects/cineger/cover.jpg", alt: `Nyatwork — cover image`,
   device: 'desktop', width: 1920, height: 1080,
@@ -94,7 +112,7 @@ export const projects: PortfolioProject[] = [
   device: 'desktop', width: 1440, height: 920,
 },
 ] },
-  { slug: 'qirincommerce', name: 'QirinCommerce', description: 'Multi-domain e-commerce & CRM platform', url: 'https://www.azibeauty.mn', logo: '/logos/shop-logo.png', cover: {
+  { slug: 'azibeauty', name: 'AziBeauty', description: 'Multi-domain e-commerce & CRM platform', url: 'https://www.azibeauty.mn', logo: '/logos/azibeauty-logo.png', cover: {
   id: 'cover', src: "/projects/azibeauty/cover.jpg", alt: `Qirin — cover image`,
   device: 'desktop', width: 1260, height: 630,
 }, media: [
@@ -139,7 +157,6 @@ export const projects: PortfolioProject[] = [
   device: 'desktop', width: 1440, height: 920,
 },
 ] },
-  { slug: 'hubwyn', name: 'Hubwyn', description: '', url: '', logo: '/logos/hubwyn-logo.png', cover: emptyCover('Hubwyn'), media: [] },
   { slug: 'khurs', name: 'Khurs', description: '', url: '', logo: '/logos/khurs-logo.png', cover: emptyCover('Khurs'), media: [] },
   { slug: 'ufe-training', name: 'UFE Training', description: '', url: '', logo: '/logos/ufe-logo.png', cover: emptyCover('UFE Training'), media: [] },
 ]
