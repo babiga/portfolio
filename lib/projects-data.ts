@@ -72,15 +72,28 @@ export const projects: PortfolioProject[] = [
   device: 'mobile', width: 420, height: 908,
 },
   {
-  id: '2', src: "/projects/cineger/2.jpg", alt: `Cineger — media 2`,
-  device: 'desktop', width: 1440, height: 920,
-},
-  {
-  id: '3', src: "/projects/cineger/3.jpg", alt: `Cineger — media 3`,
+  id: '2', src: "/projects/cineger/3.jpg", alt: `Cineger — media 3`,
   device: 'desktop', width: 1000, height: 1000,
 },
+  {
+  id: '3', src: "/projects/cineger/2.jpg", alt: `Cineger — media 2`,
+  device: 'desktop', width: 1440, height: 920,
+},
+
 ] },
-  { slug: 'effictiv', name: 'Effictiv', description: '', url: '', logo: '/logos/effictiv-logo.png', cover: emptyCover('Effictiv'), media: [] },
+  { slug: 'effictiv', name: 'Effictiv', description: 'Open-source software energy intelligence dashboard', url: 'https://effictiv-landing.vercel.app', logo: '/logos/effictiv-logo.png', cover: {
+  id: 'cover', src: "/projects/effictiv/cover.jpg", alt: `Effictiv — cover image`,
+  device: 'desktop', width: 1200, height: 630,
+}, media: [
+    {
+  id: '1', src: "/projects/effictiv/1.jpg", alt: `Effictiv — media 1`,
+  device: 'desktop', width: 1920, height: 1080,
+},
+    {
+  id: '2', src: "/projects/effictiv/2.png", alt: `Effictiv — media 2`,
+  device: 'desktop', width: 1440, height: 920,
+},
+] },
   { slug: 'hubwyn', name: 'Hubwyn', description: '', url: '', logo: '/logos/hubwyn-logo.png', cover: emptyCover('Hubwyn'), media: [] },
   { slug: 'khurs', name: 'Khurs', description: '', url: '', logo: '/logos/khurs-logo.png', cover: emptyCover('Khurs'), media: [] },
   { slug: 'ufe-training', name: 'UFE Training', description: '', url: '', logo: '/logos/ufe-logo.png', cover: emptyCover('UFE Training'), media: [] },
