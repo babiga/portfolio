@@ -158,14 +158,6 @@ export const projects: PortfolioProject[] = [
       width: 1920,
       height: 1080,
       },
-      {
-        id: "6",
-        src: "/projects/membro/6.jpg",
-        alt: `Membro — media 6`,
-       device: "desktop",
-      width: 1000,
-      height: 1000,
-      },
     ],
   },
   {
@@ -342,7 +334,7 @@ export const projects: PortfolioProject[] = [
   {
     slug: "khurs",
     name: "Khurs",
-    description: "",
+    description: "B2B orders and inventory management system",
     url: "https://www.khurs.mn",
     logo: "/logos/khurs-logo.png",
     cover: {
