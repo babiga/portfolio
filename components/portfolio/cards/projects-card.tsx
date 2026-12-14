@@ -18,7 +18,7 @@ function ProjectList({ items, duplicate = false }: { items: Project[]; duplicate
           <div className="grid size-14 place-items-center overflow-hidden rounded-xl border border-border bg-card">
             <img
               alt={duplicate || index >= projects.length ? '' : project.name}
-              className="h-full w-full object-cover"
+              className="h-full w-full object-contain"
               src={project.logo}
             />
           </div>
@@ -43,7 +43,7 @@ export function ProjectsCard() {
           <ChevronRight className="size-3.5" aria-hidden="true" />
         </span>
       </div>
-      <div className="space-y-3 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
+      <div className="space-y-3 overflow-hidden mask-[linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
         <div className="flex w-max motion-safe:animate-marquee">
           <ProjectList items={loop} />
           <ProjectList items={loop} duplicate />
