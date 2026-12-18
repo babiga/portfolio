@@ -37,15 +37,11 @@ export type PortfolioLink = {
 
 export const links: PortfolioLink[] = [
   {
-    label: "KhangalHugo - Artist persona",
+    label: "khangalhugo - Artist persona",
     href: "https://www.khangalhugo.art",
     logo: "/logos/khangalhugo.png",
   },
-  {
-    label: "Facebook",
-    href: "https://www.facebook.com/babigaa",
-    logo: "/logos/facebook.svg",
-  },
+  { label: "CV", href: profile.cvUrl, icon: FileText },
   {
     label: "Tumblr",
     href: "https://babiga.tumblr.com",
@@ -56,7 +52,11 @@ export const links: PortfolioLink[] = [
     href: "https://soundcloud.com/babiga",
     logo: "/logos/soundcloud.svg",
   },
-  { label: "CV", href: profile.cvUrl, icon: FileText },
+  {
+    label: "Behance",
+    href: "https://behance.net/babiga",
+    logo: "/logos/behance.svg",
+  },
 ];
 
 export const stats: { value: string; label: string; icon: LucideIcon }[] = [

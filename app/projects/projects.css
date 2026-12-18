@@ -67,7 +67,7 @@
   margin-top: var(--project-logo-overlap);
 }
 .project-showcase__description { color: var(--muted-foreground); font-size: 14px; line-height: 1.6; overflow-wrap: anywhere; white-space: pre-line; }
-.project-showcase__name-link { display: inline-block; max-width: 100%; border-radius: var(--radius-sm); transition: color 150ms cubic-bezier(.22, 1, .36, 1); }
+.project-showcase__name-link { display: inline-flex; align-items: center; gap: 0.3em; max-width: 100%; border-radius: var(--radius-sm); transition: color 150ms cubic-bezier(.22, 1, .36, 1); }
 .project-showcase__name-link:hover { color: var(--muted-foreground); }
 .project-showcase__name-link:active { transform: scale(.98); }
 .project-showcase__name-link:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }

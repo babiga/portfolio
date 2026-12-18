@@ -17,7 +17,7 @@ export function ProjectShowcase({ project, index }: { project: PortfolioProject;
               <a href={url} target="_blank" rel="noopener noreferrer"
                 className="project-showcase__name-link"
                 aria-label={`${project.name} (opens in a new tab)`}>
-                {project.name}{'\u00a0'}<ExternalLink className="inline-block size-4 align-baseline sm:size-5" aria-hidden="true" />
+                {project.name}<ExternalLink className="size-3.5 shrink-0 sm:size-4" aria-hidden="true" />
               </a>
             ) : project.name}
           </h2>
